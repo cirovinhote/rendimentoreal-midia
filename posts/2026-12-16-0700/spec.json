@@ -1,0 +1,6 @@
+{"slides":[
+ {"dark":true,"kicker":"Ganho real","title":"Rendeu 10%. Você ficou 10% mais rico?","body":"Não. Ainda falta descontar a inflação."},
+ {"kicker":"A conta certa","title":"Divida, não subtraia","big":"(1+r) ÷ (1+i) − 1","body":"r = rendimento líquido, já sem o IR\ni = inflação do mesmo período"},
+ {"kicker":"Exemplo hipotético","title":"Rendeu 10% líquido com inflação de 4,5%","big":"5,26%","body":"Esse é o ganho real. A conta de cabeça (10% − 4,5% = 5,5%) superestima o resultado.","note":"1,10 ÷ 1,045 − 1 = 5,26%. Números ilustrativos."},
+ {"dark":true,"kicker":"Simulador grátis","title":"Veja o ganho real da sua carteira","body":"Rentabilidade, volatilidade e Sharpe, brutos e reais. Sem cadastro. Link na bio."}
+]}
