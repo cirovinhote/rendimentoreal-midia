@@ -1,0 +1,7 @@
+{"slides":[
+ {"dark":true,"kicker":"Risco","title":"Duas carteiras renderam 12% no ano. São iguais?","body":"Não. Além do ponto de chegada, olhe o caminho."},
+ {"kicker":"Carteira A","title":"Subiu devagar, quase sem sustos","big":"Vol. 3%","body":"A rentabilidade balançou pouco ao longo do ano."},
+ {"kicker":"Carteira B","title":"Também fechou em 12%, mas chegou a cair 15% no meio do ano","big":"Vol. 18%","body":"Mesmo retorno, com muito mais sobe e desce."},
+ {"kicker":"O que isso quer dizer","title":"Volatilidade é o quanto a rentabilidade balança","body":"Com o mesmo retorno, menos volatilidade significa mais retorno por unidade de risco. É isso que o índice de Sharpe mede.","note":"Carteiras hipotéticas, para fins educativos."},
+ {"dark":true,"kicker":"Simulador grátis","title":"Veja a volatilidade e o Sharpe da sua carteira","body":"Sem cadastro. Link na bio."}
+]}
