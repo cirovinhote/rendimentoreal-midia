@@ -36,7 +36,7 @@ def font(weight, size):
 def wrap(draw, text, fnt, width):
     lines = []
     for para in text.split("\n"):
-        words, line = para.split(), ""
+        words, line = [w for w in para.split(" ") if w], ""
         for w in words:
             test = (line + " " + w).strip()
             if draw.textlength(test, font=fnt) <= width:

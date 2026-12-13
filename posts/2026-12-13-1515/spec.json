@@ -1,0 +1,8 @@
+{"slides":[
+ {"dark":true,"kicker":"Ganho real","title":"Seu CDB rendeu 14,15% em 12 meses. Quanto sobrou de verdade?","body":"R$ 10.000 a 100% do CDI, de dez/2025 a nov/2026."},
+ {"kicker":"1. Rendimento bruto","title":"R$ 10.000 viraram R$ 11.415","big":"+14,15%","note":"CDI acumulado em 12 meses até nov/2026. Fonte: Banco Central."},
+ {"kicker":"2. Imposto de renda","title":"Quanto mais tempo, menos IR","body":"Até 180 dias: 22,5%\nDe 181 a 360 dias: 20%\nDe 361 a 720 dias: 17,5%\nAcima de 720 dias: 15%","note":"Em 12 meses (365 dias), a alíquota é de 17,5%: R$ 247,63 de IR sobre o rendimento."},
+ {"kicker":"3. Rendimento líquido","title":"Depois do IR, sobraram R$ 1.167,38","big":"+11,67%","body":"Ainda falta descontar a inflação do período."},
+ {"kicker":"4. Ganho real","title":"Depois do IR e da inflação","big":"+6,54%","body":"1,1167 ÷ 1,0482 − 1 = 6,54%","note":"IPCA de 12 meses até nov/2026: 4,82%. Fonte: IBGE, 11/12/2026."},
+ {"dark":true,"kicker":"Simulador grátis","title":"Veja o ganho real da sua carteira","body":"Bruto, líquido e real, com volatilidade e Sharpe. Sem cadastro. Link na bio."}
+]}
