@@ -1,0 +1,8 @@
+{"slides":[
+ {"dark":true,"kicker":"Índice de Sharpe","title":"Rendeu mais. Mas valeu o risco que correu?","body":"Um número ajuda a responder: o índice de Sharpe."},
+ {"kicker":"A fórmula","title":"Retorno extra por unidade de risco","big":"(R − Rf) ÷ σ","body":"R = retorno da carteira\nRf = taxa livre de risco (em geral, o CDI)\nσ = volatilidade da carteira","note":"Retorno e volatilidade anualizados, no mesmo período."},
+ {"kicker":"Carteira A (hipotética)","title":"Rendeu 14% com volatilidade de 4%","big":"Sharpe 0,50","body":"(14% − 12%) ÷ 4% = 0,50","note":"CDI hipotético de 12% no período. Números ilustrativos."},
+ {"kicker":"Carteira B (hipotética)","title":"Rendeu 18% com volatilidade de 15%","big":"Sharpe 0,40","body":"(18% − 12%) ÷ 15% = 0,40","note":"CDI hipotético de 12% no período. Números ilustrativos."},
+ {"kicker":"Como ler","title":"Quanto maior, mais retorno por unidade de risco","body":"B rendeu mais, mas A entregou mais retorno para cada ponto de volatilidade.\nSharpe negativo: rendeu menos que o CDI.","note":"Só compare carteiras no mesmo período."},
+ {"dark":true,"kicker":"Simulador grátis","title":"Veja o Sharpe da sua carteira, bruto e real","body":"Real = depois de IR e inflação. Link na bio."}
+]}
