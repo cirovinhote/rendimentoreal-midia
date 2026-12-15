@@ -1,0 +1,7 @@
+{"slides":[
+ {"dark":true,"kicker":"Maior queda","title":"Caiu 50%. Quanto precisa subir para voltar?","body":"Spoiler: não são 50%."},
+ {"kicker":"A conta da recuperação","title":"R$ 10.000 caem 50% e viram R$ 5.000","big":"+100%","body":"Para voltar a R$ 10.000, os R$ 5.000 precisam dobrar.","note":"Números ilustrativos."},
+ {"kicker":"Quanto maior a queda, pior","title":"Queda e alta necessária para empatar","body":"−10%  →  +11,1%\n−20%  →  +25%\n−30%  →  +42,9%\n−40%  →  +66,7%\n−50%  →  +100%","note":"Alta necessária = queda ÷ (1 − queda). Números ilustrativos."},
+ {"kicker":"Drawdown máximo","title":"A pior queda, do pico ao fundo","body":"Mede quanto a carteira chegou a perder, do ponto mais alto até o mais baixo seguinte, num período.\nVolatilidade mostra o balanço. O drawdown mostra o tamanho do tombo.","note":"Rentabilidade passada não garante resultado futuro."},
+ {"dark":true,"kicker":"Simulador grátis","title":"Conheça o risco da sua carteira antes do tombo","body":"Rentabilidade, volatilidade e Sharpe, brutos e reais. Link na bio."}
+]}
