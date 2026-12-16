@@ -1,0 +1,8 @@
+{"slides": [
+ {"dark": true, "kicker": "Diversificação", "title": "Ter mais ativos deixa a carteira mais diversificada?", "body": "Nem sempre. Importa quanto você tem em cada um."},
+ {"kicker": "O índice IHH", "title": "Some o quadrado do peso de cada ativo", "big": "IHH = Σ p²", "body": "p = peso do ativo na carteira, em fração (25% = 0,25).\nQuanto menor o IHH, menos concentrada a carteira."},
+ {"kicker": "Carteira A (hipotética)", "title": "4 ativos, 25% em cada", "big": "0,25", "body": "4 × 0,25² = 0,25", "note": "Números ilustrativos."},
+ {"kicker": "Carteira B (hipotética)", "title": "5 ativos, mas 60% em um só", "big": "0,40", "body": "0,60² + 4 × 0,10² = 0,36 + 0,04 = 0,40\nMais ativos, mais concentração.", "note": "Números ilustrativos."},
+ {"kicker": "Número efetivo de ativos", "title": "1 ÷ IHH: a quantos ativos de mesmo peso a carteira equivale", "big": "4 vs. 2,5", "body": "Carteira A: 1 ÷ 0,25 = 4\nCarteira B: 1 ÷ 0,40 = 2,5", "note": "O IHH mede concentração por peso. Não considera a correlação entre os ativos."},
+ {"dark": true, "kicker": "Simulador grátis", "title": "Veja o índice de diversificação da sua carteira", "body": "IHH, rentabilidade, volatilidade e Sharpe, brutos e reais. Link na bio."}
+]}
