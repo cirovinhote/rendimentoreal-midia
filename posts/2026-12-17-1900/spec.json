@@ -1,0 +1,8 @@
+{"slides": [
+ {"dark": true, "kicker": "Correlação", "title": "Dois ativos arriscados juntos podem formar uma carteira menos arriscada?", "body": "Sim. Depende de como eles se movem um em relação ao outro."},
+ {"kicker": "O que é correlação", "title": "Mede se dois ativos sobem e caem juntos", "big": "−1 a +1", "body": "+1: andam sempre no mesmo sentido\n0: sem relação linear\n−1: andam em sentidos opostos"},
+ {"kicker": "Exemplo hipotético", "title": "50% em cada ativo, os dois com volatilidade de 20%", "body": "Correlação +1  →  carteira com 20%\nCorrelação +0,5  →  17,3%\nCorrelação 0  →  14,1%\nCorrelação −0,5  →  10%", "note": "Volatilidade anual da carteira. Números ilustrativos."},
+ {"kicker": "Por que funciona", "title": "Quando um cai, o outro nem sempre cai junto", "body": "As oscilações se compensam em parte. Com correlação abaixo de +1, a volatilidade da carteira fica abaixo da média ponderada das volatilidades."},
+ {"kicker": "Cuidado", "title": "Correlação muda com o tempo", "body": "É medida com dados do passado. Em crises, ativos que pareciam independentes costumam cair juntos."},
+ {"dark": true, "kicker": "Simulador grátis", "title": "Veja como a combinação dos seus ativos afeta o risco", "body": "Volatilidade, Sharpe e fronteira eficiente de Markowitz. Link na bio."}
+]}

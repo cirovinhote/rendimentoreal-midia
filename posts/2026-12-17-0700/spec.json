@@ -1,0 +1,8 @@
+{"slides": [
+ {"dark": true, "kicker": "Juros compostos", "title": "R$ 10.000 a 1% ao mês. Quanto vira em 10 anos?", "body": "Juros simples e compostos dão respostas bem diferentes."},
+ {"kicker": "Juros simples", "title": "Juros só sobre o valor inicial", "big": "R$ 22.000", "body": "R$ 100 por mês × 120 meses = R$ 12.000 de juros.", "note": "Números ilustrativos, sem IR, taxas e inflação."},
+ {"kicker": "Juros compostos", "title": "Juros sobre juros", "big": "R$ 33.004", "body": "10.000 × 1,01¹²⁰ ≈ R$ 33.004\nSão R$ 23.004 de juros: quase o dobro.", "note": "Números ilustrativos, sem IR, taxas e inflação."},
+ {"kicker": "O tempo pesa mais no fim", "title": "Mesma taxa, prazos diferentes", "body": "5 anos  →  R$ 18.167\n10 anos  →  R$ 33.004\n20 anos  →  R$ 108.926", "note": "R$ 10.000 a 1% ao mês, juros compostos. Números ilustrativos."},
+ {"kicker": "Atenção", "title": "Rendimento bruto não é o que fica no bolso", "body": "Para ver o ganho real, desconte imposto, taxas e inflação do mesmo período."},
+ {"dark": true, "kicker": "Simulador grátis", "title": "Veja quanto sua carteira rendeu de verdade", "body": "Rentabilidade bruta e real, depois de IR e inflação. Link na bio."}
+]}
