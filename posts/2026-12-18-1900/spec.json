@@ -1,0 +1,8 @@
+{"slides": [
+ {"dark": true, "kicker": "Liquidez e prazo", "title": "Se precisar do dinheiro amanhã, ele estará disponível?", "body": "Rentabilidade não é a única coisa a olhar. Liquidez e prazo também contam."},
+ {"kicker": "O que é liquidez", "title": "A rapidez para virar dinheiro na conta, sem perder valor", "big": "D+1", "body": "O número depois do D indica em quantos dias, após o pedido de resgate, o dinheiro fica disponível."},
+ {"kicker": "O que é prazo", "title": "Vencimento é a data combinada para receber o dinheiro de volta", "body": "Alguns títulos só podem ser resgatados no vencimento. Outros permitem sair antes, às vezes por um preço diferente do esperado."},
+ {"kicker": "Marcação a mercado", "title": "Vender antes do vencimento pode dar ganho ou perda", "body": "O preço de um título negociado muda com os juros do mercado. A taxa contratada vale para quem fica até o vencimento."},
+ {"kicker": "Na prática", "title": "Cada dinheiro com o seu prazo", "body": "Dinheiro para emergências pede liquidez alta.\nDinheiro para daqui a anos aceita prazos maiores."},
+ {"dark": true, "kicker": "Simulador grátis", "title": "Veja sua carteira inteira em um só lugar", "body": "Rentabilidade, risco e ganho real, depois de IR e inflação. Link na bio."}
+]}

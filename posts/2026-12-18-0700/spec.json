@@ -1,0 +1,8 @@
+{"slides": [
+ {"dark": true, "kicker": "Markowitz", "title": "Dá para ter mais retorno esperado correndo menos risco?", "body": "Às vezes, sim. Depende de como os ativos se combinam."},
+ {"kicker": "Exemplo hipotético", "title": "Dois ativos", "body": "Ativo A: retorno esperado de 10% ao ano, volatilidade de 5%\nAtivo B: retorno esperado de 16% ao ano, volatilidade de 20%\nCorrelação entre eles: 0", "note": "Números ilustrativos."},
+ {"kicker": "Troque 10% de A por B", "title": "90% em A + 10% em B", "big": "10,6%", "body": "Retorno esperado sobe de 10% para 10,6% ao ano.\nVolatilidade cai de 5% para 4,92%.", "note": "Exemplo hipotético, correlação 0. Números ilustrativos."},
+ {"kicker": "Fronteira eficiente", "title": "As carteiras com o maior retorno esperado para cada nível de risco", "body": "Uma carteira abaixo da fronteira pode ser melhorada: mesmo risco com mais retorno esperado, ou mesmo retorno esperado com menos risco."},
+ {"kicker": "Cuidado", "title": "Retorno, volatilidade e correlação são estimativas", "body": "A fronteira é calculada com dados do passado. Se esses números mudarem, a fronteira muda junto."},
+ {"dark": true, "kicker": "Simulador grátis", "title": "Veja a fronteira eficiente com os seus ativos", "body": "Fronteira de Markowitz, volatilidade e Sharpe da sua carteira. Link na bio."}
+]}
