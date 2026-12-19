@@ -1,0 +1,8 @@
+{"slides": [
+ {"dark": true, "kicker": "Volatilidade", "title": "De onde vem o número da volatilidade?", "body": "É uma conta: medir o quanto os retornos se afastam da média."},
+ {"kicker": "Passo 1", "title": "Junte os retornos de cada período", "big": "Média: 1%", "body": "Exemplo hipotético, 6 meses:\n+2%, −1%, +3%, 0%, +1%, +1%", "note": "Números ilustrativos."},
+ {"kicker": "Passo 2", "title": "Calcule o desvio-padrão", "big": "1,41% ao mês", "body": "Eleve ao quadrado a distância de cada retorno até a média, some, divida por n − 1 e tire a raiz quadrada.", "note": "(1 + 4 + 4 + 1 + 0 + 0) ÷ 5 = 2. Raiz de 2 ≈ 1,41."},
+ {"kicker": "Passo 3", "title": "Anualize pela raiz do número de períodos", "big": "4,90% ao ano", "body": "Dados mensais: × √12\nDados diários: × √252 (dias úteis)", "note": "√2% × √12 = 1,414% × 3,464 ≈ 4,90%. Números ilustrativos."},
+ {"kicker": "Como ler", "title": "Quanto maior, mais os retornos se espalham", "body": "Volatilidade não mostra a direção: altas fortes também a aumentam.\nSó compare carteiras no mesmo período e com a mesma frequência de dados."},
+ {"dark": true, "kicker": "Simulador grátis", "title": "Veja a volatilidade e o Sharpe da sua carteira", "body": "Calculados para você. Link na bio."}
+]}

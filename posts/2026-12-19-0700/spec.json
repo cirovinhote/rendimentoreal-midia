@@ -1,0 +1,8 @@
+{"slides": [
+ {"dark": true, "kicker": "Renda fixa", "title": "Poupança, Tesouro Selic e CDB: o que muda entre eles?", "body": "Três perguntas ajudam a comparar: como rende, quem garante e quanto de IR."},
+ {"kicker": "Poupança", "title": "Rende por uma regra definida em lei", "body": "Selic acima de 8,5% ao ano: 0,5% ao mês + TR.\nSelic até 8,5% ao ano: 70% da Selic + TR.\nIsenta de IR para pessoa física. Coberta pelo FGC.", "note": "Lei 8.177/1991, art. 12 (redação da Lei 12.703/2012)."},
+ {"kicker": "Tesouro Selic", "title": "Título público que acompanha a taxa Selic", "body": "Garantia: Tesouro Nacional.\nIR pela tabela regressiva.\nO preço pode oscilar um pouco se vender antes do vencimento."},
+ {"kicker": "CDB", "title": "Título emitido por um banco", "body": "Rende o que foi contratado, por exemplo um percentual do CDI.\nIR pela tabela regressiva.\nFGC: até R$ 250 mil por CPF, por instituição ou conglomerado.", "note": "Teto global do FGC: R$ 1 milhão por CPF a cada 4 anos."},
+ {"kicker": "Tesouro Selic e CDB", "title": "IR regressivo: quanto mais tempo, menos imposto", "body": "Até 180 dias: 22,5%\nDe 181 a 360 dias: 20%\nDe 361 a 720 dias: 17,5%\nAcima de 720 dias: 15%", "note": "Alíquota sobre o rendimento, não sobre o valor aplicado."},
+ {"dark": true, "kicker": "Simulador grátis", "title": "Veja o ganho real dos seus investimentos", "body": "Rentabilidade e risco, depois de IR e inflação. Link na bio."}
+]}
