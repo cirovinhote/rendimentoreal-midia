@@ -1,0 +1,8 @@
+{"slides":[
+ {"dark":true,"kicker":"Simulador grátis","title":"Sua carteira em poucos números","body":"O que o simulador do Rendimento Real mostra, tela por tela."},
+ {"kicker":"1. Rentabilidade","title":"Bruta e real","body":"Bruta: quanto a carteira rendeu no período.\nReal: quanto sobrou depois do IR e da inflação. É o ganho de poder de compra."},
+ {"kicker":"2. Volatilidade","title":"O quanto os retornos balançam","body":"É o desvio-padrão dos retornos, anualizado.\nQuanto maior, mais sobe e desce no caminho."},
+ {"kicker":"3. Índice de Sharpe","title":"Retorno extra por unidade de risco","big":"Sharpe","body":"(Retorno − taxa livre de risco) ÷ volatilidade.\nNo simulador, bruto e real."},
+ {"kicker":"4. Diversificação","title":"IHH e fronteira eficiente","body":"Índice de Diversificação (IHH): mostra se o dinheiro está concentrado em poucos ativos.\nFronteira de Markowitz: as combinações com o maior retorno esperado para cada nível de risco."},
+ {"dark":true,"kicker":"Rendimento Real","title":"Monte sua carteira e veja os números","body":"Grátis, sem planilha. Link na bio."}
+]}

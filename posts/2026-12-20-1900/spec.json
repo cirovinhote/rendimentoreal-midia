@@ -1,0 +1,8 @@
+{"slides":[
+ {"dark":true,"kicker":"Retorno acumulado","title":"Média de 0% ao ano. Por que perdeu dinheiro?","body":"Números ilustrativos."},
+ {"kicker":"Ano 1","title":"R$ 10.000 sobem 50% e viram R$ 15.000","big":"+50%","note":"Números ilustrativos."},
+ {"kicker":"Ano 2","title":"R$ 15.000 caem 50% e viram R$ 7.500","big":"−50%","note":"Números ilustrativos."},
+ {"kicker":"A média engana","title":"Média simples: 0%. Resultado acumulado:","big":"−25%","body":"Retornos se multiplicam, não se somam.","note":"Acumulado = (1 + r1) × (1 + r2) − 1."},
+ {"kicker":"O balanço cobra seu preço","title":"Mesma média de 0%, balanços diferentes","body":"+10% e −10%  →  −1%\n+30% e −30%  →  −9%\n+50% e −50%  →  −25%\nMais volatilidade, acumulado menor.","note":"Números ilustrativos."},
+ {"dark":true,"kicker":"Simulador grátis","title":"Veja a rentabilidade e a volatilidade da sua carteira","body":"Brutas e reais, depois de IR e inflação. Link na bio."}
+]}
