@@ -1,0 +1,40 @@
+{
+ "slides": [
+  {
+   "dark": true,
+   "kicker": "Rebalanceamento",
+   "title": "Você montou 50/50. Um ano depois, ainda é 50/50?",
+   "body": "Números ilustrativos."
+  },
+  {
+   "kicker": "No início",
+   "title": "R$ 5.000 no ativo A e R$ 5.000 no ativo B",
+   "big": "50% | 50%",
+   "note": "Números ilustrativos."
+  },
+  {
+   "kicker": "Um ano depois",
+   "title": "A subiu 60%. B ficou parado.",
+   "big": "62% | 38%",
+   "body": "A: R$ 8.000. B: R$ 5.000.\nTotal: R$ 13.000.",
+   "note": "Números ilustrativos. Pesos arredondados (61,5% e 38,5%)."
+  },
+  {
+   "kicker": "A carteira se moveu sozinha",
+   "title": "Sem nenhuma decisão, o risco mudou",
+   "body": "Neste exemplo, a carteira ficou mais concentrada no ativo A.\nO IHH foi de 0,50 para 0,53.",
+   "note": "IHH = soma dos quadrados dos pesos. 0,615² + 0,385² ≈ 0,53."
+  },
+  {
+   "kicker": "Rebalancear",
+   "title": "Voltar aos pesos definidos no início",
+   "body": "Pode ser feito com novos aportes ou com vendas.\nVendas podem gerar custos e imposto."
+  },
+  {
+   "dark": true,
+   "kicker": "Simulador grátis",
+   "title": "Veja os pesos e a diversificação da sua carteira",
+   "body": "Índice de Diversificação (IHH) e fronteira eficiente. Link na bio."
+  }
+ ]
+}

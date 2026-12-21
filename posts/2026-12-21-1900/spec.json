@@ -1,0 +1,8 @@
+{"slides":[
+ {"dark":true,"kicker":"Benchmark","title":"Rendeu 11% no ano. Foi bom?","body":"Depende de com o que você compara.\nNúmeros ilustrativos."},
+ {"kicker":"O que é benchmark","title":"Uma referência para comparar o resultado","body":"Renda fixa pós-fixada: CDI.\nInflação: IPCA.\nAções brasileiras: Ibovespa."},
+ {"kicker":"Exemplo hipotético","title":"A carteira rendeu 11%. O CDI no mesmo período, 12%.","big":"91,7% do CDI","note":"Números ilustrativos. 11% ÷ 12% ≈ 0,917."},
+ {"kicker":"Compare do jeito certo","title":"Mesma janela, mesma base","body":"Mesmas datas de início e fim.\nBruto com bruto, líquido com líquido."},
+ {"kicker":"Não é só retorno","title":"Olhe o risco junto","body":"Superar a referência com muito mais volatilidade pode não compensar.\nO Índice de Sharpe ajuda nessa leitura."},
+ {"dark":true,"kicker":"Simulador grátis","title":"Veja a rentabilidade, a volatilidade e o Sharpe da sua carteira","body":"Brutos e reais, depois de IR e inflação. Link na bio."}
+]}
