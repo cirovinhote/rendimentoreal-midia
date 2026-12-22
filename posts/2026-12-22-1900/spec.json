@@ -1,0 +1,8 @@
+{"slides":[
+ {"dark":true,"kicker":"Aporte x rendimento","title":"O patrimônio subiu 50%. Rendeu 50%?","body":"Nem todo crescimento é rendimento.\nNúmeros ilustrativos."},
+ {"kicker":"Exemplo hipotético","title":"Começou com R$ 10.000. Terminou com R$ 15.000.","body":"Ao longo do período, aportou mais R$ 4.000."},
+ {"kicker":"Quanto rendeu em reais","title":"Tire o que saiu do seu bolso","big":"R$ 1.000","note":"15.000 − 10.000 − 4.000 = 1.000."},
+ {"kicker":"Em porcentagem","title":"Se o aporte entrou no último dia, o ganho veio só dos R$ 10.000","big":"10%","note":"Números ilustrativos. 1.000 ÷ 10.000 = 10%."},
+ {"kicker":"A regra","title":"Rentabilidade mede o dinheiro trabalhando, não o dinheiro entrando","body":"O momento de cada aporte muda a conta.\nO método das cotas, usado pelos fundos, separa os dois."},
+ {"dark":true,"kicker":"Simulador grátis","title":"Veja a rentabilidade, a volatilidade e o Sharpe da sua carteira","body":"Brutos e reais, depois de IR e inflação. Link na bio."}
+]}
