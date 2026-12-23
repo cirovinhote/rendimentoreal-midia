@@ -1,0 +1,41 @@
+{
+ "slides": [
+  {
+   "kicker": "Peso na carteira",
+   "title": "Um ativo caiu 20%. Sua carteira caiu 20%?",
+   "body": "Depende de quanto ele pesa nela.",
+   "dark": true
+  },
+  {
+   "kicker": "A regra",
+   "title": "Retorno da carteira = média ponderada",
+   "big": "Σ peso × retorno",
+   "body": "Peso = fatia de cada ativo no início do período.",
+   "note": "Vale para um período sem aportes, resgates ou rebalanceamento."
+  },
+  {
+   "kicker": "Carteira hipotética",
+   "title": "R$ 10.000 em três ativos",
+   "body": "Ativo A: 50%, rendeu +10%\nAtivo B: 30%, rendeu +5%\nAtivo C: 20%, rendeu −20%",
+   "note": "Números ilustrativos."
+  },
+  {
+   "kicker": "Contribuição de cada um",
+   "title": "Peso × retorno, somados",
+   "big": "+2,5%",
+   "body": "A: 0,50 × 10% = +5,0 p.p.\nB: 0,30 × 5% = +1,5 p.p.\nC: 0,20 × (−20%) = −4,0 p.p.",
+   "note": "R$ 10.000 viraram R$ 10.250. Números ilustrativos."
+  },
+  {
+   "kicker": "Como ler",
+   "title": "O tamanho da posição importa tanto quanto o retorno",
+   "body": "Queda grande em ativo pequeno pesa pouco.\nQueda pequena em ativo grande pode pesar muito."
+  },
+  {
+   "kicker": "Simulador grátis",
+   "title": "Veja a composição e a rentabilidade da sua carteira",
+   "body": "Volatilidade e Sharpe, brutos e reais.\nLink na bio.",
+   "dark": true
+  }
+ ]
+}

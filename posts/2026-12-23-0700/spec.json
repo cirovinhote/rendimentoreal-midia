@@ -1,0 +1,8 @@
+{"slides": [
+ {"kicker": "Taxas equivalentes", "title": "1% ao mês é o mesmo que 12% ao ano?", "body": "Não. Com juros compostos, a conta é outra.", "dark": true},
+ {"kicker": "Do mês para o ano", "title": "Eleve à potência, não multiplique", "big": "12,68% a.a.", "body": "(1 + 0,01)¹² − 1 ≈ 12,68%", "note": "Números ilustrativos, sem IR, taxas e inflação."},
+ {"kicker": "Do ano para o mês", "title": "12% ao ano não é 1% ao mês", "big": "0,95% a.m.", "body": "(1 + 0,12)^(1/12) − 1 ≈ 0,95%", "note": "Números ilustrativos, sem IR, taxas e inflação."},
+ {"kicker": "Vários anos", "title": "Rendeu 21% em 2 anos. Quanto é por ano?", "big": "10% a.a.", "body": "(1 + 0,21)^(1/2) − 1 = 10%\nNão 10,5%: 1,10 × 1,10 = 1,21.", "note": "Números ilustrativos."},
+ {"kicker": "Por que importa", "title": "Só compare taxas na mesma base", "body": "Mensal com mensal, anual com anual.\nE sempre no mesmo período."},
+ {"kicker": "Simulador grátis", "title": "Veja a rentabilidade da sua carteira, bruta e real", "body": "Real = depois de IR e inflação. Link na bio.", "dark": true}
+]}
