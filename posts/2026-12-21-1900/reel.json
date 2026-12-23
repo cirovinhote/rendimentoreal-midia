@@ -1,0 +1,6 @@
+{"cenas":[
+{"dark":true,"kicker":"Bom ou ruim?","title":"Rendeu 11% no ano. Vale comemorar?","body":"Falta uma informação.","seg":3},
+{"kicker":"No mesmo período","title":"Agora compare","barras":[["CDI",12,"12%"],["Sua carteira",11,"11%"]],"note":"Exemplo hipotético, 12 meses.","seg":4},
+{"kicker":"Resultado","title":"Perdeu para o CDI","big":"91,7%","body":"do CDI: 11% ÷ 12%","note":"Números ilustrativos.","seg":4},
+{"kicker":"Compare direito","title":"Mesmas datas, mesma base","body":"Bruto com bruto.\nLíquido com líquido.\nE olhe o risco junto.","seg":4.4},
+{"dark":true,"kicker":"Simulador grátis","title":"E a sua carteira, ganhou do CDI?","body":"Veja volatilidade e Sharpe.\nLink na bio.","seg":3.6}]}
