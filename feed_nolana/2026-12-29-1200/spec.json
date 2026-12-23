@@ -1,0 +1,10 @@
+{"ilustracao":"feed_nolana/ilustracoes/ampulheta.svg",
+"capa":{"titulo":"<mark>1% ao ano</mark><br>parece pouco.<br>E em 20 anos?","sub":"O custo também<br>se acumula, como<br><mark>os juros compostos.</mark>"},
+"texto":{"corpo":"O <b>custo da carteira</b><br>é tudo o que você paga<br>para investir. Ele sai<br>do rendimento todo ano,<br>e o que saiu deixa<br>de render depois."},
+"comparacao":{
+"a":{"titulo":"CARTEIRA A","pares":[["Rendimento:","10% a.a."],["Custo:","0%"]],"destaque":"R$ 67.275","conta":"R$ 10.000 × 1,10²⁰"},
+"b":{"titulo":"CARTEIRA B","pares":[["Rendimento:","10% a.a."],["Custo:","1 p.p."]],"destaque":"R$ 56.044","conta":"R$ 10.000 × 1,09²⁰"},
+"nota":"20 anos, antes de impostos. Números ilustrativos."},
+"leitura":{"titulo":"Quanto maior<br>o prazo, mais<br>o custo pesa<br>no resultado","frase":"A diferença foi de <b>R$ 11.231</b>, cerca de <b>17%</b> do valor final da carteira A.","alerta":"<b>Custo baixo não é tudo:</b><br>compare com o que ele entrega."},
+"resumo":{"titulo":"O custo da carteira","itens":["Reduz o rendimento todos os anos;","Pesa mais quanto maior o prazo;","Precisa ser conhecido e comparado."],"fecho":"<b>Você sabe quanto <mark>paga</mark><br>na sua carteira hoje?</b><br>Some todas as taxas<br>antes de comparar."},
+"fim":{"texto":"Decisões de investimento<br>com método, clareza<br>e transparência.","link":"Conheça: link na bio"}}
