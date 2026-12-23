@@ -1,0 +1,10 @@
+{"ilustracao":"feed_nolana/ilustracoes/balanca.svg",
+"capa":{"titulo":"<mark>Rendeu mais.</mark><br>Mas valeu a pena<br>o risco que correu?","sub":"Um número ajuda<br>a responder:<br><mark>o índice de Sharpe.</mark>"},
+"texto":{"corpo":"O <b>índice de Sharpe</b><br>nos ajuda a entender<br>quanto retorno<br>excedente uma<br>carteira entrega<br>por unidade de risco<br>assumido."},
+"comparacao":{
+"a":{"titulo":"CARTEIRA A","pares":[["Rendimento:","14%"],["Volatilidade:","4%"]],"destaque":"Sharpe: 0,50","conta":"(14% − 12%) ÷ 4% = 0,50"},
+"b":{"titulo":"CARTEIRA B","pares":[["Rendimento:","18%"],["Volatilidade:","15%"]],"destaque":"Sharpe: 0,40","conta":"(18% − 12%) ÷ 15% = 0,40"},
+"nota":"12 meses, CDI hipotético de 12%. Números ilustrativos."},
+"leitura":{"titulo":"Quanto maior<br>o Sharpe, mais<br>retorno por<br>unidade de risco","frase":"<b>B</b> rendeu mais, mas <b>A</b> entregou mais retorno para cada ponto de volatilidade.","alerta":"<b>Sharpe negativo:</b><br>rendeu menos que o CDI."},
+"resumo":{"titulo":"O índice de Sharpe","itens":["Mede o retorno ajustado ao risco;","Compara carteiras no mesmo período;","Ajuda a avaliar qual foi mais eficiente."],"fecho":"<b>Você sabe qual é o <mark>Sharpe</mark><br>da sua carteira?</b><br>Pergunte a quem cuida<br>dos seus investimentos."},
+"fim":{"texto":"Decisões de investimento<br>com método, clareza<br>e transparência.","link":"Conheça: link na bio"}}
