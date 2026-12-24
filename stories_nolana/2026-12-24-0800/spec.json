@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {
+   "kicker": "Retorno acumulado",
+   "title": "Uma média de 0% ao ano pode terminar em perda",
+   "body": "Entenda por que a média simples engana.\nNúmeros ilustrativos."
+  },
+  {
+   "kicker": "Exemplo hipotético",
+   "title": "Dois anos, uma subida e uma queda",
+   "body": "Ano 1: R$ 10.000 sobem 50% e viram R$ 15.000.\nAno 2: R$ 15.000 caem 50% e viram R$ 7.500.",
+   "note": "Números ilustrativos."
+  },
+  {
+   "kicker": "O resultado",
+   "title": "Média simples de 0%. Resultado acumulado:",
+   "big": "−25%",
+   "body": "Retornos se multiplicam, não se somam.\n1,50 × 0,50 = 0,75.",
+   "note": "Acumulado = (1 + r1) × (1 + r2) − 1. Números ilustrativos."
+  },
+  {
+   "kicker": "A oscilação cobra seu preço",
+   "title": "Mesma média de 0%, oscilações diferentes",
+   "body": "+10% e −10%: acumulado de −1%\n+30% e −30%: acumulado de −9%\n+50% e −50%: acumulado de −25%\nQuanto maior a oscilação, menor o acumulado.",
+   "note": "Números ilustrativos, antes de IR e custos."
+  },
+  {
+   "title": "fim"
+  }
+ ]
+}
