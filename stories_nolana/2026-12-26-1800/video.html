@@ -1,0 +1,47 @@
+<html><body style="margin:0;background:#0F2A22"><canvas id=c width=1080 height=1920></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d'),G='#D9A441',C='#F3ECDD',M='rgba(243,236,221,.62)',BG='#0F2A22',R='#E58A6B';
+const cl=v=>Math.max(0,Math.min(1,v)),e=v=>{v=cl(v);return v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2},p=(t,a,b)=>e((t-a)/(b-a));
+const F=(s,w=400)=>x.font=`${w} ${s}px Montserrat`,S=(s,w=600)=>x.font=`${w} ${s}px "Crimson Text"`;
+const X=y=>130+y*265, Y=v=>1330-(v-6000)*0.0635; // years, reais
+const brl=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+function T(s,X0,Y0,a=1,col=C,al='left'){x.globalAlpha=a;x.fillStyle=col;x.textAlign=al;x.fillText(s,X0,Y0);x.globalAlpha=1}
+function head(t,a,b,lines){const o=Math.min(cl((t-a)/.35),cl((b-t)/.3));if(o<=0)return;S(92);lines.forEach((l,i)=>T(l[0],90,360+i*100,o,l[1]||C))}
+function draw(t){x.fillStyle=BG;x.fillRect(0,0,1080,1920);
+ const end=p(t,15.4,16);
+ // headings
+ head(t,-1,2.3,[['Você investe'],['R$ 10.000.',G]]);
+ head(t,2.5,5.2,[['No primeiro ano,'],['sobe 50%.',G]]);
+ head(t,5.4,8.3,[['No segundo,'],['cai 50%.',R]]);
+ head(t,8.5,11.6,[['A média deu zero.'],['Faltam R$ 2.500.',R]]);
+ head(t,11.8,15.5,[['Para voltar ao início,'],['precisa subir 33,3%.',G]]);
+ const A=1-end;
+ if(A>0){x.globalAlpha=A;
+ // axis
+ x.lineWidth=2;x.strokeStyle='rgba(243,236,221,.28)';x.beginPath();x.moveTo(90,1390);x.lineTo(990,1390);x.stroke();
+ F(30,500);['Início','Ano 1','Ano 2'].forEach((s,i)=>T(s,X(i),1440,A*(i==0?1:i==1?p(t,2.4,3):p(t,5.3,6)),M,i?'center':'left'));
+ // reference
+ const r=p(t,8.6,9.4);if(r>0){x.globalAlpha=A*.8;x.setLineDash([4,12]);x.strokeStyle=C;x.lineWidth=3;x.beginPath();x.moveTo(X(0),Y(1e4));x.lineTo(X(0)+(X(3)-X(0))*r,Y(1e4));x.stroke();x.setLineDash([])}
+ // line
+ const a=p(t,2.5,4.4),b=p(t,5.4,7.2),d=p(t,11.9,13.6);
+ let px=X(a),v=1e4+5e3*a;x.globalAlpha=A;x.lineWidth=10;x.lineJoin='round';x.lineCap='round';
+ x.strokeStyle=G;x.beginPath();x.moveTo(X(0),Y(1e4));x.lineTo(px,Y(v));x.stroke();
+ if(b>0){px=X(1+b);v=15e3-7500*b;x.strokeStyle=R;x.beginPath();x.moveTo(X(1),Y(15e3));x.lineTo(px,Y(v));x.stroke()}
+ if(d>0){px=X(2+d);v=7500+2500*d;x.strokeStyle=G;x.setLineDash([2,22]);x.beginPath();x.moveTo(X(2),Y(7500));x.lineTo(px,Y(v));x.stroke();x.setLineDash([])}
+ // gap bar
+ const g=p(t,9.3,10)*(1-p(t,11.6,12));if(g>0){x.globalAlpha=A*g;x.strokeStyle=R;x.lineWidth=5;x.beginPath();x.moveTo(X(2)+60,Y(1e4)+6);x.lineTo(X(2)+60,Y(7500));x.stroke();F(38,600);T('− R$ 2.500',X(2)+82,(Y(1e4)+Y(7500))/2+13,A*g,R)}
+ // markers
+ const dot=(X0,Y0,col,o)=>{x.globalAlpha=A*o;x.fillStyle=BG;x.beginPath();x.arc(X0,Y0,19,0,7);x.fill();x.fillStyle=col;x.beginPath();x.arc(X0,Y0,13,0,7);x.fill()};
+ dot(X(0),Y(1e4),C,1);if(b>0)dot(X(1),Y(15e3),G,1);if(d>0)dot(X(2),Y(7500),R,1);
+ dot(px,Y(v),d>0?G:b>0?R:a>0?G:C,1);
+ // values
+ F(44,600);T('R$ 10.000',X(0)-4,Y(1e4)+72,A);
+ if(a>0)T(brl(a<1?v:15e3),X(a),Y(1e4+5e3*a)-44,A,G,a<.3?'left':'center');
+ if(b>0)T(brl(15e3-7500*b),X(1+b)+(b<1?34:0),Y(15e3-7500*b)+(b<1?0:70),A,R,b<1?'left':'center');
+ if(d>0)T(brl(7500+2500*d),Math.min(X(2+d),880),Y(7500+2500*d)-44,A*cl((d-.9)*10),G,'center');
+ }
+ if(end>0){S(92);['Mostraram a você','só a média?'].forEach((l,i)=>T(l,90,760+i*104,end));
+  S(92);const q=p(t,16.2,16.8);T('Pergunte quanto',90,1000,q,G);T('oscilou no caminho.',90,1104,q,G);
+  const w=p(t,16.9,17.5);x.globalAlpha=w;x.letterSpacing='14px';S(58);T('NOLANA',90,1340,w);x.letterSpacing='0px';F(32,500);T('@nolana_wealth',90,1394,w,M)}
+ F(28,500);T('Exemplo hipotético, antes de impostos e custos.',90,1530,1,M);T('Conteúdo educativo. Não é recomendação de investimento.',90,1570,1,M);
+}
+</script></body></html>
