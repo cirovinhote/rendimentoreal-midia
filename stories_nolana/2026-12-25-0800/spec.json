@@ -1,0 +1,30 @@
+{
+ "slides": [
+  {
+   "kicker": "Ganho real",
+   "title": "Rendeu 10%. Você ficou 10% mais rico?",
+   "body": "O que importa é quanto o seu dinheiro passou a comprar."
+  },
+  {
+   "kicker": "Exemplo hipotético",
+   "title": "O dinheiro cresceu. Os preços também.",
+   "body": "R$ 10.000 rendem 10% líquidos em um ano e viram R$ 11.000.\nNo mesmo ano, a inflação foi de 4,5%: o que custava R$ 10.000 passou a custar R$ 10.450.",
+   "note": "Números ilustrativos. Conteúdo educativo, não é recomendação."
+  },
+  {
+   "kicker": "A conta certa",
+   "title": "Divida, não subtraia",
+   "big": "5,26%",
+   "body": "R$ 11.000 ÷ R$ 10.450 ≈ 1,0526.\nO ganho real no ano foi de 5,26%.\nA subtração simples daria 5,5% e superestimaria o resultado.",
+   "note": "Ganho real = (1 + r) ÷ (1 + i) − 1. Números ilustrativos."
+  },
+  {
+   "kicker": "Na prática",
+   "title": "Três cuidados ao olhar um rendimento",
+   "body": "Use o rendimento líquido, depois de impostos e custos.\nCompare com a inflação do mesmo período.\nLembre que o objetivo é poder de compra, não apenas um número maior."
+  },
+  {
+   "title": "fim"
+  }
+ ]
+}
