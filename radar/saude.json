@@ -1,8 +1,8 @@
 {
- "coletado_em": "2026-12-26T16:19:14+00:00",
+ "coletado_em": "2026-12-26T16:21:26+00:00",
  "consultados": 44,
  "com_dados": 32,
- "itens": 14503,
+ "itens": 25109,
  "detalhe": [
   {
    "nome": "Nubank",
@@ -81,7 +81,7 @@
   },
   {
    "nome": "Banco XP S.A.",
-   "itens": 4000,
+   "itens": 9303,
    "erro": null
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "nome": "Banco XP S.A. (XP Empresas)",
-   "itens": 4000,
+   "itens": 9303,
    "erro": null
   },
   {

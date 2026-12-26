@@ -1,0 +1,249 @@
+{
+ "coletado_em": "2026-12-26T16:21:26+00:00",
+ "periodo": "operacoes do mes anterior fechado (M-1)",
+ "faixas": [
+  {
+   "tipo": "CDB",
+   "unid": "aa",
+   "liquidez": "vencimento",
+   "prazo": "1 a 3 anos",
+   "produtos": 1203,
+   "mediana": 14.35,
+   "p95": 16.4
+  },
+  {
+   "tipo": "CDB",
+   "unid": "aa",
+   "liquidez": "vencimento",
+   "prazo": "acima de 3 anos",
+   "produtos": 1648,
+   "mediana": 14.55,
+   "p95": 17.04
+  },
+  {
+   "tipo": "CDB",
+   "unid": "aa",
+   "liquidez": "vencimento",
+   "prazo": "ate 1 ano",
+   "produtos": 422,
+   "mediana": 13.84,
+   "p95": 15.05
+  },
+  {
+   "tipo": "CDB",
+   "unid": "cdi",
+   "liquidez": "diaria",
+   "prazo": "1 a 3 anos",
+   "produtos": 13,
+   "mediana": 102.0,
+   "p95": 110.0
+  },
+  {
+   "tipo": "CDB",
+   "unid": "cdi",
+   "liquidez": "diaria",
+   "prazo": "acima de 3 anos",
+   "produtos": 4,
+   "mediana": 100.0,
+   "p95": 120.0
+  },
+  {
+   "tipo": "CDB",
+   "unid": "cdi",
+   "liquidez": "diaria",
+   "prazo": "ate 1 ano",
+   "produtos": 2,
+   "mediana": 150.0,
+   "p95": 150.0
+  },
+  {
+   "tipo": "CDB",
+   "unid": "cdi",
+   "liquidez": "vencimento",
+   "prazo": "1 a 3 anos",
+   "produtos": 189,
+   "mediana": 103.0,
+   "p95": 113.0
+  },
+  {
+   "tipo": "CDB",
+   "unid": "cdi",
+   "liquidez": "vencimento",
+   "prazo": "acima de 3 anos",
+   "produtos": 133,
+   "mediana": 105.0,
+   "p95": 117.0
+  },
+  {
+   "tipo": "CDB",
+   "unid": "cdi",
+   "liquidez": "vencimento",
+   "prazo": "ate 1 ano",
+   "produtos": 107,
+   "mediana": 100.75,
+   "p95": 106.0
+  },
+  {
+   "tipo": "CDB",
+   "unid": "ipca",
+   "liquidez": "vencimento",
+   "prazo": "1 a 3 anos",
+   "produtos": 33,
+   "mediana": 8.5,
+   "p95": 9.5
+  },
+  {
+   "tipo": "CDB",
+   "unid": "ipca",
+   "liquidez": "vencimento",
+   "prazo": "acima de 3 anos",
+   "produtos": 30,
+   "mediana": 8.29,
+   "p95": 9.05
+  },
+  {
+   "tipo": "LCA",
+   "unid": "aa",
+   "liquidez": "vencimento",
+   "prazo": "1 a 3 anos",
+   "produtos": 552,
+   "mediana": 12.54,
+   "p95": 13.62
+  },
+  {
+   "tipo": "LCA",
+   "unid": "aa",
+   "liquidez": "vencimento",
+   "prazo": "acima de 3 anos",
+   "produtos": 173,
+   "mediana": 12.52,
+   "p95": 13.94
+  },
+  {
+   "tipo": "LCA",
+   "unid": "aa",
+   "liquidez": "vencimento",
+   "prazo": "ate 1 ano",
+   "produtos": 202,
+   "mediana": 11.7,
+   "p95": 12.73
+  },
+  {
+   "tipo": "LCA",
+   "unid": "cdi",
+   "liquidez": "vencimento",
+   "prazo": "1 a 3 anos",
+   "produtos": 43,
+   "mediana": 92.0,
+   "p95": 95.0
+  },
+  {
+   "tipo": "LCA",
+   "unid": "cdi",
+   "liquidez": "vencimento",
+   "prazo": "acima de 3 anos",
+   "produtos": 21,
+   "mediana": 93.5,
+   "p95": 97.5
+  },
+  {
+   "tipo": "LCA",
+   "unid": "cdi",
+   "liquidez": "vencimento",
+   "prazo": "ate 1 ano",
+   "produtos": 16,
+   "mediana": 89.0,
+   "p95": 95.0
+  },
+  {
+   "tipo": "LCA",
+   "unid": "ipca",
+   "liquidez": "vencimento",
+   "prazo": "1 a 3 anos",
+   "produtos": 7,
+   "mediana": 6.9,
+   "p95": 7.28
+  },
+  {
+   "tipo": "LCA",
+   "unid": "ipca",
+   "liquidez": "vencimento",
+   "prazo": "acima de 3 anos",
+   "produtos": 3,
+   "mediana": 6.17,
+   "p95": 7.19
+  },
+  {
+   "tipo": "LCI",
+   "unid": "aa",
+   "liquidez": "vencimento",
+   "prazo": "1 a 3 anos",
+   "produtos": 104,
+   "mediana": 12.41,
+   "p95": 13.6
+  },
+  {
+   "tipo": "LCI",
+   "unid": "aa",
+   "liquidez": "vencimento",
+   "prazo": "acima de 3 anos",
+   "produtos": 31,
+   "mediana": 12.14,
+   "p95": 14.0
+  },
+  {
+   "tipo": "LCI",
+   "unid": "aa",
+   "liquidez": "vencimento",
+   "prazo": "ate 1 ano",
+   "produtos": 3,
+   "mediana": 11.91,
+   "p95": 13.0
+  },
+  {
+   "tipo": "LCI",
+   "unid": "cdi",
+   "liquidez": "vencimento",
+   "prazo": "1 a 3 anos",
+   "produtos": 29,
+   "mediana": 92.5,
+   "p95": 97.5
+  },
+  {
+   "tipo": "LCI",
+   "unid": "cdi",
+   "liquidez": "vencimento",
+   "prazo": "acima de 3 anos",
+   "produtos": 4,
+   "mediana": 92.0,
+   "p95": 98.0
+  },
+  {
+   "tipo": "LCI",
+   "unid": "cdi",
+   "liquidez": "vencimento",
+   "prazo": "ate 1 ano",
+   "produtos": 9,
+   "mediana": 90.0,
+   "p95": 104.27
+  },
+  {
+   "tipo": "LCI",
+   "unid": "ipca",
+   "liquidez": "vencimento",
+   "prazo": "1 a 3 anos",
+   "produtos": 3,
+   "mediana": 7.0,
+   "p95": 7.2
+  },
+  {
+   "tipo": "LCI",
+   "unid": "ipca",
+   "liquidez": "vencimento",
+   "prazo": "acima de 3 anos",
+   "produtos": 7,
+   "mediana": 6.6,
+   "p95": 7.2
+  }
+ ]
+}
