@@ -1,0 +1,228 @@
+{
+ "coletado_em": "2026-12-26T16:19:14+00:00",
+ "consultados": 44,
+ "com_dados": 32,
+ "itens": 14503,
+ "detalhe": [
+  {
+   "nome": "Nubank",
+   "itens": 26,
+   "erro": null
+  },
+  {
+   "nome": "Midway S.A.",
+   "itens": 1,
+   "erro": null
+  },
+  {
+   "nome": "Santander Corretora",
+   "itens": 5,
+   "erro": null
+  },
+  {
+   "nome": "PicPay",
+   "itens": 180,
+   "erro": null
+  },
+  {
+   "nome": "Banco Santander Pessoa Física",
+   "itens": 60,
+   "erro": null
+  },
+  {
+   "nome": "Mercado Pago",
+   "itens": 41,
+   "erro": null
+  },
+  {
+   "nome": "Banco do Brasil",
+   "itens": 22,
+   "erro": null
+  },
+  {
+   "nome": "Banco Bmg S.A",
+   "itens": 27,
+   "erro": null
+  },
+  {
+   "nome": "next",
+   "itens": 0,
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+  },
+  {
+   "nome": "Bradesco Pessoa Física",
+   "itens": 0,
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+  },
+  {
+   "nome": "Banrisul",
+   "itens": 15,
+   "erro": null
+  },
+  {
+   "nome": "Banco Mercantil",
+   "itens": 4,
+   "erro": null
+  },
+  {
+   "nome": "Banco PAN",
+   "itens": 1,
+   "erro": null
+  },
+  {
+   "nome": "Banco Safra",
+   "itens": 115,
+   "erro": null
+  },
+  {
+   "nome": "Banco Guanabara",
+   "itens": 0,
+   "erro": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "nome": "Banco XP S.A.",
+   "itens": 4000,
+   "erro": null
+  },
+  {
+   "nome": "Banco XP S.A. (Rico)",
+   "itens": 1468,
+   "erro": null
+  },
+  {
+   "nome": "Banco XP S.A. (XP Empresas)",
+   "itens": 4000,
+   "erro": null
+  },
+  {
+   "nome": "Azimut Brasil",
+   "itens": 102,
+   "erro": null
+  },
+  {
+   "nome": "Clear Corretora",
+   "itens": 1,
+   "erro": null
+  },
+  {
+   "nome": "modalmais Trader",
+   "itens": 0,
+   "erro": null
+  },
+  {
+   "nome": "Monte Bravo",
+   "itens": 1008,
+   "erro": null
+  },
+  {
+   "nome": "WHG",
+   "itens": 21,
+   "erro": null
+  },
+  {
+   "nome": "Stone e Ton",
+   "itens": 36,
+   "erro": null
+  },
+  {
+   "nome": "PagBank",
+   "itens": 0,
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  },
+  {
+   "nome": "banco BV - Corporate",
+   "itens": 9,
+   "erro": null
+  },
+  {
+   "nome": "Sicredi",
+   "itens": 50,
+   "erro": null
+  },
+  {
+   "nome": "Sisprime do Brasil",
+   "itens": 3,
+   "erro": null
+  },
+  {
+   "nome": "Sicoob",
+   "itens": 0,
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+  },
+  {
+   "nome": "CAIXA",
+   "itens": 0,
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+  },
+  {
+   "nome": "Banco BRB",
+   "itens": 9,
+   "erro": null
+  },
+  {
+   "nome": "Itaú",
+   "itens": 1726,
+   "erro": null
+  },
+  {
+   "nome": "Unicred",
+   "itens": 29,
+   "erro": null
+  },
+  {
+   "nome": "Neon",
+   "itens": 67,
+   "erro": null
+  },
+  {
+   "nome": "Ágora Investimentos",
+   "itens": 0,
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+  },
+  {
+   "nome": "banco Digio",
+   "itens": 1,
+   "erro": null
+  },
+  {
+   "nome": "Uber Conta by Digio",
+   "itens": 1,
+   "erro": null
+  },
+  {
+   "nome": "BTG Banking",
+   "itens": 737,
+   "erro": null
+  },
+  {
+   "nome": "BTG Investimentos",
+   "itens": 737,
+   "erro": null
+  },
+  {
+   "nome": "CITI",
+   "itens": 0,
+   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+  },
+  {
+   "nome": "Banco Inter PF",
+   "itens": 0,
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+  },
+  {
+   "nome": "Banco do Nordeste do Brasil S.A.",
+   "itens": 0,
+   "erro": "HTTPError: HTTP Error 504: Gateway Timeout"
+  },
+  {
+   "nome": "InfinitePay",
+   "itens": 0,
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+  },
+  {
+   "nome": "ASA Sociedade Credito Fina Invest. S.A.",
+   "itens": 1,
+   "erro": null
+  }
+ ]
+}
