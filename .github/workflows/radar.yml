@@ -1,8 +1,6 @@
-name: Radar renda fixa (dados abertos)
+name: Radar renda fixa (referencia mensal)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 10 * * 1-5"   # 07:17 em Fortaleza, dias uteis
   push:
     branches: [radar-dados]
     paths: ["scripts/radar/**", ".github/workflows/radar.yml"]
@@ -20,5 +18,5 @@ jobs:
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
           git add radar
-          git commit -m "Radar: dados do dia" || exit 0
+          git commit -m "Radar: referencia mensal" || exit 0
           git push origin radar-dados
