@@ -1,0 +1,24 @@
+name: Radar renda fixa (dados abertos)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 10 * * 1-5"   # 07:17 em Fortaleza, dias uteis
+  push:
+    branches: [radar-dados]
+    paths: ["scripts/radar/**", ".github/workflows/radar.yml"]
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: radar-dados}
+      - run: python3 scripts/radar/coletar.py
+      - run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add radar
+          git commit -m "Radar: dados do dia" || exit 0
+          git push origin radar-dados
