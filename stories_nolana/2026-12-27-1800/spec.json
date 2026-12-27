@@ -1,0 +1,43 @@
+{
+ "tema": "organização do início do ano: revisão em cinco linhas (reserva, vencimentos, objetivo e prazo, informes de rendimentos, custos)",
+ "formato": "carrossel",
+ "layout": "E (lista / anotação de caderno), fundo creme",
+ "telas": 4,
+ "textos": [
+  {
+   "tela": "1/4",
+   "titulo": "Antes de janeiro: uma folha e cinco linhas",
+   "apoio": "Uma revisão simples dos investimentos. Leva cerca de uma hora, com os extratos ao lado.",
+   "lista": [
+    "Reserva de emergência",
+    "Vencimentos de 2027",
+    "Objetivo e prazo",
+    "Informes de rendimentos",
+    "Custos do ano"
+   ]
+  },
+  {
+   "tela": "2/4",
+   "itens": [
+    "Reserva de emergência: quantos meses dos seus gastos ela cobre? E onde está aplicada: dá para resgatar no mesmo dia? Ex.: gastos de R$ 8.000 por mês e reserva de R$ 48.000: cobre 6 meses (números ilustrativos).",
+    "Vencimentos de 2027: anote a data de cada aplicação que vence no ano e o que pretende fazer com o valor. Ex.: março de 2027, vencem R$ 30.000; destino anotado: entrada do apartamento, em 2028 (exemplo hipotético)."
+   ]
+  },
+  {
+   "tela": "3/4",
+   "itens": [
+    "Objetivo e prazo: dê um nome e uma data a cada parte do dinheiro.",
+    "Informes de rendimentos: guarde o de cada banco e corretora na mesma pasta.",
+    "Custos do ano: some as taxas e veja o valor em reais. Ex.: 1,5% ao ano sobre R$ 200.000, cerca de R$ 3.000 (números ilustrativos)."
+   ]
+  },
+  {
+   "tela": "4/4",
+   "titulo": "Preencha à mão, com o número exato de cada linha.",
+   "apoio": "Se alguma ficar em branco, esse é o primeiro assunto a resolver em janeiro.",
+   "pergunta": "Qual das cinco linhas seria mais difícil de preencher hoje?",
+   "marca": "logo_completo (fundo transparente)"
+  }
+ ],
+ "aviso": "Conteúdo educativo. Não é recomendação de investimento."
+}
