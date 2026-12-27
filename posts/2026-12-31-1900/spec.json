@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "kicker": "Fim de ano",
+   "title": "5 números para anotar antes do ano virar",
+   "body": "Salve e preencha com os dados da sua carteira.",
+   "dark": true
+  },
+  {
+   "kicker": "Rentabilidade",
+   "big": "1",
+   "title": "Quanto a carteira rendeu no ano",
+   "body": "Anote também as datas de início e fim.\nSem período, o número não diz nada."
+  },
+  {
+   "kicker": "Referência",
+   "big": "2",
+   "title": "Quanto rendeu o CDI nas mesmas datas",
+   "body": "Ou outra referência que combine com a sua carteira."
+  },
+  {
+   "kicker": "Ganho real",
+   "big": "3",
+   "title": "Quanto sobrou depois de IR e inflação",
+   "body": "É o que de fato aumentou seu poder de compra."
+  },
+  {
+   "kicker": "Volatilidade",
+   "big": "4",
+   "title": "Quanto a carteira balançou",
+   "body": "Dois resultados iguais podem ter tido caminhos bem diferentes."
+  },
+  {
+   "kicker": "Concentração",
+   "big": "5",
+   "title": "Quanto pesa o maior ativo",
+   "body": "Quanto maior o peso, mais ele decide o resultado do próximo ano."
+  },
+  {
+   "kicker": "Simulador grátis",
+   "title": "Monte sua carteira e veja esses números",
+   "body": "Link na bio.",
+   "dark": true
+  }
+ ]
+}

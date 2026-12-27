@@ -1,0 +1,35 @@
+{
+ "slides": [
+  {
+   "kicker": "Risco em reais",
+   "title": "Uma queda de 20% parece pouco. E em reais?",
+   "body": "A porcentagem é a mesma.\nO susto, não.",
+   "dark": true
+  },
+  {
+   "kicker": "A mesma queda",
+   "title": "O que 20% tiram de cada carteira",
+   "body": "R$ 10.000: menos R$ 2.000\nR$ 50.000: menos R$ 10.000\nR$ 200.000: menos R$ 40.000",
+   "note": "Números ilustrativos."
+  },
+  {
+   "kicker": "O caminho de volta",
+   "title": "De R$ 160.000 de volta a R$ 200.000",
+   "big": "+25%",
+   "body": "A queda foi de 20%. A alta para empatar é maior.",
+   "note": "40.000 ÷ 160.000 = 25%. Números ilustrativos."
+  },
+  {
+   "kicker": "Faça o teste",
+   "title": "Escreva a queda em reais antes que ela aconteça",
+   "body": "Valor investido × queda possível.\nR$ 50.000 × 30% = R$ 15.000.\n\nVendo esse número, você manteria o plano?",
+   "note": "Queda hipotética, só para o exercício."
+  },
+  {
+   "kicker": "Simulador grátis",
+   "title": "Veja a volatilidade da sua carteira",
+   "body": "E também a rentabilidade e o Sharpe.\nLink na bio.",
+   "dark": true
+  }
+ ]
+}

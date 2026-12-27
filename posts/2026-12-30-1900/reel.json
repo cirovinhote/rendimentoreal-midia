@@ -1,0 +1,57 @@
+{
+ "cenas": [
+  {
+   "dark": true,
+   "kicker": "Conta de cabeça",
+   "title": "Em quantos anos seu dinheiro dobra?",
+   "body": "Dá para estimar em 5 segundos.",
+   "seg": 3.2
+  },
+  {
+   "kicker": "Regra dos 72",
+   "title": "Divida 72 pela taxa anual",
+   "big": "72 ÷ 12 = 6",
+   "body": "A 12% ao ano, cerca de 6 anos.",
+   "note": "Aproximação para juros compostos.",
+   "seg": 4.6
+  },
+  {
+   "kicker": "Tempo para dobrar",
+   "title": "Taxa menor, mais espera",
+   "barras": [
+    [
+     "12% ao ano",
+     6,
+     "6 anos"
+    ],
+    [
+     "8% ao ano",
+     9,
+     "9 anos"
+    ],
+    [
+     "6% ao ano",
+     12,
+     "12 anos"
+    ]
+   ],
+   "note": "Taxas hipotéticas, antes de IR e inflação.",
+   "seg": 4.8
+  },
+  {
+   "kicker": "E o poder de compra?",
+   "title": "Com inflação, demora mais",
+   "big": "10 anos",
+   "body": "12% com inflação de 4,5%:\nganho real de 7,2% ao ano.",
+   "note": "1,12 ÷ 1,045 − 1 = 7,2%. 72 ÷ 7,2 = 10. Números ilustrativos.",
+   "seg": 5
+  },
+  {
+   "kicker": "Simulador grátis",
+   "title": "Veja o ganho real da sua carteira",
+   "body": "Depois de IR e inflação.\nLink na bio.",
+   "dark": true,
+   "seg": 3.4
+  }
+ ]
+}

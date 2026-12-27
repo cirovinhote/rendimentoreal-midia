@@ -1,0 +1,62 @@
+{
+ "cenas": [
+  {
+   "dark": true,
+   "kicker": "R$ 500 por mês",
+   "title": "Começar 10 anos antes muda quanto?",
+   "body": "Mesmo valor, mesma taxa.",
+   "seg": 3.2
+  },
+  {
+   "kicker": "Do seu bolso",
+   "title": "50% a mais",
+   "barras": [
+    [
+     "20 anos",
+     120000,
+     "R$ 120.000"
+    ],
+    [
+     "30 anos",
+     180000,
+     "R$ 180.000"
+    ]
+   ],
+   "note": "Total aportado: R$ 500 × 240 ou 360 meses.",
+   "seg": 4.2
+  },
+  {
+   "kicker": "Valor final",
+   "title": "Mais que o dobro",
+   "barras": [
+    [
+     "20 anos",
+     231020,
+     "R$ 231.020"
+    ],
+    [
+     "30 anos",
+     502258,
+     "R$ 502.258"
+    ]
+   ],
+   "note": "Exemplo hipotético: 0,5% ao mês, antes de IR e inflação.",
+   "seg": 4.6
+  },
+  {
+   "kicker": "A diferença",
+   "title": "Valor final maior em",
+   "big": "117%",
+   "body": "Os primeiros aportes\nrendem por mais tempo.",
+   "note": "502.258 ÷ 231.020 = 2,17. Números ilustrativos.",
+   "seg": 4.4
+  },
+  {
+   "kicker": "Simulador grátis",
+   "title": "E a sua carteira, quanto já rendeu?",
+   "body": "Bruto e real.\nLink na bio.",
+   "dark": true,
+   "seg": 3.4
+  }
+ ]
+}
