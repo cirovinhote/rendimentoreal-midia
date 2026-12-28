@@ -1,0 +1,10 @@
+{"ilustracao":"feed_nolana/ilustracoes/balanca.svg",
+"capa":{"titulo":"Sua carteira<br><mark>mudou</mark> e você<br>não fez nada.","sub":"O mercado mexe<br>nos pesos <mark>sem pedir<br>licença.</mark>"},
+"texto":{"corpo":"Quando um ativo sobe<br>mais que o outro, ele<br>passa a <b>pesar mais</b>.<br>E o risco da carteira<br>muda junto, sem<br>nenhuma ordem sua."},
+"comparacao":{
+"a":{"titulo":"EM JANEIRO","pares":[["Ativo A:","R$ 60 mil"],["Ativo B:","R$ 40 mil"]],"destaque":"60% / 40%","conta":"Total: R$ 100 mil"},
+"b":{"titulo":"EM DEZEMBRO","pares":[["Ativo A:","R$ 78 mil"],["Ativo B:","R$ 42 mil"]],"destaque":"65% / 35%","conta":"Total: R$ 120 mil"},
+"nota":"A subiu 30% e B subiu 5% no ano. Números ilustrativos."},
+"leitura":{"titulo":"O patrimônio<br>cresceu. Mas<br>depende mais<br>do ativo A","frase":"Se A cair, o tombo será <b>maior</b> do que o combinado no início.","alerta":"<b>Antes de mexer:</b><br>considere impostos e custos."},
+"resumo":{"titulo":"Revisão de janeiro","itens":["Anote o peso atual de cada ativo;","Compare com o peso que você definiu;","Veja se o plano ainda serve."],"fecho":"<b><mark>Salve</mark> e confira<br>a sua carteira.</b><br>Não definiu os pesos?<br>Comece por aí."},
+"fim":{"texto":"Decisões de investimento<br>com método, clareza<br>e transparência.","link":"Fale com a gente no Direct"}}
