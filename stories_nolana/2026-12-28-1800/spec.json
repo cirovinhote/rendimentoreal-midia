@@ -1,0 +1,14 @@
+{
+ "tema": "prazo e objetivo antes do produto: depósito mensal para juntar R$ 100.000 em 3, 5, 10 e 15 anos (exemplo hipotético, 0,5% ao mês)",
+ "formato": "video",
+ "layout": "B (gráfico de barras em tela cheia, pouco texto), fundo verde-escuro",
+ "duracao_s": 20,
+ "textos": [
+  "Meta: juntar R$ 100.000.",
+  "Quanto guardar por mês? | Depósito mensal necessário, por prazo: 3 anos R$ 2.542; 5 anos R$ 1.433; 10 anos R$ 610; 15 anos R$ 344",
+  "Em 15 anos, R$ 344 por mês. R$ 61.894 saem do seu bolso. Os outros R$ 38.106 vêm do rendimento.",
+  "Antes de escolher o investimento, qual é o prazo do seu objetivo? NOLANA @nolana_wealth",
+  "Exemplo hipotético: rendimento de 0,5% ao mês (cerca de 6,2% ao ano), sem impostos, custos e inflação. Conteúdo educativo. Não é recomendação de investimento."
+ ],
+ "conta": "PMT = 100000 * 0.005 / (1.005**n - 1), n = 36, 60, 120, 180 meses"
+}

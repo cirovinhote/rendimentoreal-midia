@@ -1,0 +1,32 @@
+<html><body style="margin:0;background:#0F2A22"><canvas id=c width=1080 height=1920></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d'),G='#D9A441',C='#F3ECDD',M='rgba(243,236,221,.66)',BG='#0F2A22';
+const cl=v=>Math.max(0,Math.min(1,v)),e=v=>{v=cl(v);return v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2},p=(t,a,b)=>e((t-a)/(b-a));
+const F=(s,w=400)=>x.font=`${w} ${s}px Montserrat`,S=(s,w=600)=>x.font=`${w} ${s}px "Crimson Text"`;
+function T(s,X0,Y0,a=1,col=C,al='left'){x.globalAlpha=a;x.fillStyle=col;x.textAlign=al;x.fillText(s,X0,Y0);x.globalAlpha=1}
+function head(t,a,b,lines){const o=Math.min(cl((t-a)/.35),cl((b-t)/.3));if(o<=0)return;S(92);lines.forEach((l,i)=>T(l[0],90,370+i*100,o,l[1]||C))}
+const D=[['3 anos',2542],['5 anos',1433],['10 anos',610],['15 anos',344]];
+const base=1360,H=v=>v/2542*560,BX=i=>120+i*232,BW=150;
+function draw(t){x.fillStyle=BG;x.fillRect(0,0,1080,1920);
+ const end=p(t,15.2,15.8),A=1-end;
+ head(t,-1,2.6,[['Meta: juntar'],['R$ 100.000.',G]]);
+ head(t,2.8,10.9,[['Quanto guardar'],['por mês?',G]]);
+ head(t,11.1,15.3,[['Em 15 anos,'],['R$ 344 por mês.',G]]);
+ if(A>0){
+  const sub=Math.min(p(t,11.6,12.2),A);F(32,500);
+  T('R$ 61.894 saem do seu bolso.',90,610,sub,C);T('Os outros R$ 38.106 vêm do rendimento.',90,656,sub,C);
+  x.globalAlpha=A;x.lineWidth=2;x.strokeStyle='rgba(243,236,221,.3)';x.beginPath();x.moveTo(90,base);x.lineTo(990,base);x.stroke();
+  D.forEach(([lab,v],i)=>{const g=p(t,3.2+i*1.8,4.4+i*1.8);if(g<=0)return;
+   const dim=i<3?1-.6*p(t,11.2,11.8):1,o=A*dim,h=H(v)*g;
+   x.globalAlpha=o;x.fillStyle=i==3&&t>11.2?G:C;if(!(i==3&&t>11.2))x.globalAlpha=o*.9;
+   x.fillRect(BX(i),base-h,BW,h);
+   F(30,500);T(lab,BX(i)+BW/2,base+50,o,M,'center');
+   F(40,600);T('R$ '+Math.round(v*cl(g*1.02)).toLocaleString('pt-BR'),BX(i)+BW/2,base-h-26,o*cl((g-.15)*3),i==3&&t>11.2?G:C,'center');
+  });
+  F(30,500);T('Depósito mensal necessário, por prazo',90,700,A*p(t,3.4,4)*(1-p(t,11.2,11.6)),M);
+ }
+ if(end>0){S(92);['Antes de escolher','o investimento,'].forEach((l,i)=>T(l,90,700+i*100,end));
+  const q=p(t,16.1,16.7);S(92);T('qual é o prazo',90,960,q,G);T('do seu objetivo?',90,1060,q,G);
+  const w=p(t,17,17.6);x.globalAlpha=w;x.letterSpacing='14px';S(58);T('NOLANA',90,1320,w);x.letterSpacing='0px';F(32,500);T('@nolana_wealth',90,1374,w,M)}
+ F(28,500);T('Exemplo hipotético: rendimento de 0,5% ao mês (cerca de',90,1490,1,M);T('6,2% ao ano), sem impostos, custos e inflação.',90,1530,1,M);T('Conteúdo educativo. Não é recomendação de investimento.',90,1570,1,M);
+}
+</script></body></html>
