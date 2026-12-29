@@ -1,0 +1,85 @@
+{
+ "layout": "novo",
+ "cenas": [
+  {
+   "tipo": "numero",
+   "fundo": "violeta",
+   "seg": 1.5,
+   "numero": "−20%",
+   "legenda": "Parece pouco?"
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "coral",
+   "seg": 1.3,
+   "cartoes": [
+    "E em",
+    "reais?"
+   ]
+  },
+  {
+   "tipo": "barras",
+   "fundo": "claro",
+   "seg": 3.4,
+   "titulo": [
+    "A mesma queda"
+   ],
+   "barras": [
+    [
+     "Carteira de R$ 10 mil",
+     2000,
+     "− R$ 2 mil"
+    ],
+    [
+     "Carteira de R$ 50 mil",
+     10000,
+     "− R$ 10 mil"
+    ],
+    [
+     "Carteira de R$ 200 mil",
+     40000,
+     "− R$ 40 mil"
+    ]
+   ],
+   "nota": "Números ilustrativos. Conteúdo educativo."
+  },
+  {
+   "tipo": "numero",
+   "fundo": "verde",
+   "seg": 2.8,
+   "titulo": [
+    "De R$ 160 mil de volta",
+    "a R$ 200 mil:"
+   ],
+   "numero": "+25%",
+   "conta": true,
+   "sub": "40 ÷ 160 = 25%",
+   "legenda": "A alta tem que ser maior",
+   "nota": "Números ilustrativos. Conteúdo educativo."
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "coral",
+   "seg": 1.6,
+   "cartoes": [
+    "Você aguenta",
+    "ou vende?"
+   ]
+  },
+  {
+   "tipo": "tela",
+   "fundo": "escuro",
+   "seg": 2.8,
+   "titulo": [
+    "E a sua carteira?"
+   ],
+   "legenda": "Veja quanto ela oscila"
+  },
+  {
+   "tipo": "fim",
+   "fundo": "violeta",
+   "seg": 2,
+   "nota": "Conteúdo educativo. Não é recomendação de investimento."
+  }
+ ]
+}

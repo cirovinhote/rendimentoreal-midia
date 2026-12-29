@@ -1,0 +1,25 @@
+<body style="margin:0"><canvas id=c width=1080 height=1920></canvas><img id=s style="display:none"><script>
+const x=c.getContext('2d'),P={violeta:'#4F35E8',coral:'#FF6B4A',claro:'#FBFAF6',escuro:'#0B1929',verde:'#19C98A',amarelo:'#FFD84D'};
+const TX={violeta:'claro',coral:'escuro',claro:'escuro',escuro:'claro',verde:'escuro',amarelo:'escuro'},HI={violeta:'amarelo',coral:'claro',claro:'violeta',escuro:'verde',verde:'claro',amarelo:'violeta'};
+const cl=v=>Math.max(0,Math.min(1,v)),p=(t,a,d=.3)=>1-Math.pow(1-cl((t-a)/d),4);
+const f=(z,w=900)=>x.font=`${w} ${z}px Inter`;
+const fit=(s,z,w,W)=>{f(z,w);const m=x.measureText(s).width;if(m>W){z=z*W/m;f(z,w)}return z};
+function T(s,X,Y,col,al='left',o=1){x.globalAlpha=o;x.fillStyle=col;x.textAlign=al;x.fillText(s,X,Y);x.globalAlpha=1}
+function card(s,cy,z,b,g,k,r){z=fit(s,z,900,860);const w=x.measureText(s).width+z*.7,h=z*1.3;x.save();x.translate(540,cy);x.rotate(r);x.scale(.7+.3*k,.7+.3*k);x.globalAlpha=k;x.fillStyle=b;x.beginPath();x.roundRect(-w/2,-h/2,w,h,28);x.fill();x.fillStyle=g;x.textAlign='center';x.fillText(s,0,z*.36);x.restore();x.globalAlpha=1}
+function cap(q,t,D,col,hi){if(!q)return;const w=q.split(' '),st=Math.min(.36,(D-.4)/w.length),i=Math.floor(t/st);fit(q,58,800,920);let X=540-x.measureText(q).width/2;w.forEach((a,j)=>{T(a,X,1500,j==Math.min(i,w.length-1)?hi:col,'left',j<=i?1:.28);X+=x.measureText(a+' ').width})}
+function cont(s,k){return s.replace(/[\d.]*\d(,\d+)?/,m=>{const d=(m.split(',')[1]||'').length,v=parseFloat(m.replace(/\./g,'').replace(',','.'))*k;return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})})}
+function cena(q,t,i,n){const D=q.seg,b=q.fundo||'claro',K=P[TX[b]],H=P[HI[b]];x.fillStyle=P[b];x.fillRect(0,0,1080,1920);
+ if(q.tipo!='fim'){f(34,800);T('RENDIMENTO REAL',80,250,K)}
+ if(q.titulo){q.titulo.forEach((l,j)=>{fit(l,q.tipo=='tela'?76:70,900,920);q.tipo=='tela'?T(l,540,440+j*84,K,'center',i?p(t,j*.1):1):T(l,80,470+j*84,K,'left',i?p(t,j*.1):1)})}
+ if(q.tipo=='numero'){const k=i?.82+.18*p(t,0,.35):1+.05*p(t,0,1.4);const s=q.conta?cont(q.numero,p(t,.1,.7)):q.numero;fit(q.numero,440,900,930);x.save();x.translate(540,980);x.scale(k,k);T(s,0,150,q.cor?P[q.cor]:K,'center');x.restore();if(q.sub){fit(q.sub,50,700,920);T(q.sub,540,1270,K,'center',p(t,.5))}}
+ if(q.tipo=='cartoes'){const y0=960-(q.cartoes.length-1)*105,C=[[P.escuro,P.claro],[P.claro,P.escuro],[P.amarelo,P.escuro]];q.cartoes.forEach((s,j)=>card(s,y0+j*210,140,...C[j%3],p(t,j*.35),j%2?.035:-.045))}
+ if(q.tipo=='barras'){const m=Math.max(...q.barras.map(a=>a[1])),h=Math.min(250,760/q.barras.length);q.barras.forEach((a,j)=>{const Y=690+j*h,k=p(t,.2+j*.35,.7);f(46,800);T(a[0],80,Y,K,'left',cl(k*3));x.fillStyle=P[a[3]||(j==q.barras.length-1?'coral':'violeta')];x.beginPath();x.roundRect(80,Y+22,Math.max(24,920*a[1]/m*k),88,18);x.fill();f(60,900);const w=x.measureText(a[2]).width,L=920*a[1]/m;const dentro=L>w+60;T(a[2],dentro?80+L-30:80+L+28,Y+88,dentro?P.claro:K,dentro?'right':'left',cl(k*2-1))})}
+ if(q.tipo=='item'){f(620);T(q.numero,70,1010,H,'left',p(t,0,.2));q.texto.forEach((l,j)=>{fit(l,96,900,920);T(l,80,1180+j*112,K,'left',p(t,.08+j*.08))})}
+ if(q.tipo=='tela'){const k=p(t,.1,.5),w=820,h=w*s.naturalHeight/s.naturalWidth,X=130,Y=600+(1-k)*500;x.save();x.beginPath();x.roundRect(X,Y,w,h,44);x.clip();x.drawImage(s,X,Y,w,h);x.restore();x.strokeStyle='rgba(255,255,255,.25)';x.lineWidth=5;x.beginPath();x.roundRect(X,Y,w,h,44);x.stroke();const a=t-1.2;if(a>0&&a<1){x.globalAlpha=1-a;x.strokeStyle=P.amarelo;x.lineWidth=12;x.beginPath();x.arc(540,Y+h*.761,30+130*a,0,7);x.stroke();x.globalAlpha=1}}
+ if(q.tipo=='fim'){fit(q.chamada||'Simule grátis',120,900,920);T(q.chamada||'Simule grátis',540,860,K,'center',p(t,0));card(q.botao||'link na bio',1040,120,P.amarelo,P.escuro,p(t,.3),-.03);f(46,800);T('RENDIMENTO REAL',540,1240,K,'center')}
+ cap(q.legenda,t-(i?.15:-.3),D,K,H);
+ if(q.nota){fit(q.nota,30,500,920);T(q.nota,540,1590,K,'center',.85)}
+}
+let R;function dur(){return R.cenas.reduce((a,q)=>a+q.seg,0)}
+function draw(t){let i=0,a=0;while(i<R.cenas.length-1&&t>=a+R.cenas[i].seg)a+=R.cenas[i++].seg;cena(R.cenas[i],t-a,i,R.cenas.length)}
+</script>

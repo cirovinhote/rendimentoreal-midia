@@ -1,23 +1,44 @@
 {
+ "layout": "novo",
  "cenas": [
   {
-   "dark": true,
-   "kicker": "Conta de cabeça",
-   "title": "Em quantos anos seu dinheiro dobra?",
-   "body": "Dá para estimar em 5 segundos.",
-   "seg": 3.2
+   "tipo": "numero",
+   "fundo": "violeta",
+   "seg": 1.5,
+   "numero": "72",
+   "legenda": "Guarde esse número"
   },
   {
-   "kicker": "Regra dos 72",
-   "title": "Divida 72 pela taxa anual",
-   "big": "72 ÷ 12 = 6",
-   "body": "A 12% ao ano, cerca de 6 anos.",
-   "note": "Aproximação para juros compostos.",
-   "seg": 4.6
+   "tipo": "cartoes",
+   "fundo": "coral",
+   "seg": 1.7,
+   "cartoes": [
+    "Ele diz quando",
+    "seu dinheiro",
+    "dobra"
+   ]
   },
   {
-   "kicker": "Tempo para dobrar",
-   "title": "Taxa menor, mais espera",
+   "tipo": "numero",
+   "fundo": "claro",
+   "seg": 2.6,
+   "titulo": [
+    "A 12% ao ano:"
+   ],
+   "numero": "6 anos",
+   "conta": true,
+   "cor": "violeta",
+   "sub": "72 ÷ 12 = 6",
+   "legenda": "Divida 72 pela taxa",
+   "nota": "Aproximação. Números ilustrativos. Conteúdo educativo."
+  },
+  {
+   "tipo": "barras",
+   "fundo": "claro",
+   "seg": 3.2,
+   "titulo": [
+    "Taxa menor, mais espera"
+   ],
    "barras": [
     [
      "12% ao ano",
@@ -35,23 +56,36 @@
      "12 anos"
     ]
    ],
-   "note": "Taxas hipotéticas, antes de IR e inflação.",
-   "seg": 4.8
+   "nota": "Aproximação. Antes de IR e inflação."
   },
   {
-   "kicker": "E o poder de compra?",
-   "title": "Com inflação, demora mais",
-   "big": "10 anos",
-   "body": "12% com inflação de 4,5%:\nganho real de 7,2% ao ano.",
-   "note": "1,12 ÷ 1,045 − 1 = 7,2%. 72 ÷ 7,2 = 10. Números ilustrativos.",
-   "seg": 5
+   "tipo": "numero",
+   "fundo": "verde",
+   "seg": 3,
+   "titulo": [
+    "Com inflação de 4,5%,",
+    "12% vira 7,2% real:"
+   ],
+   "numero": "10 anos",
+   "conta": true,
+   "sub": "72 ÷ 7,2 = 10",
+   "legenda": "Para dobrar o poder de compra",
+   "nota": "Antes de IR. Números ilustrativos. Conteúdo educativo."
   },
   {
-   "kicker": "Simulador grátis",
-   "title": "Veja o ganho real da sua carteira",
-   "body": "Depois de IR e inflação.\nLink na bio.",
-   "dark": true,
-   "seg": 3.4
+   "tipo": "tela",
+   "fundo": "escuro",
+   "seg": 2.8,
+   "titulo": [
+    "E o seu, dobra quando?"
+   ],
+   "legenda": "Veja seu ganho real"
+  },
+  {
+   "tipo": "fim",
+   "fundo": "violeta",
+   "seg": 2,
+   "nota": "Conteúdo educativo. Não é recomendação de investimento."
   }
  ]
 }

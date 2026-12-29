@@ -1,0 +1,86 @@
+{
+ "layout": "novo",
+ "cenas": [
+  {
+   "tipo": "numero",
+   "fundo": "violeta",
+   "seg": 1.5,
+   "numero": "5",
+   "legenda": "números antes do ano virar"
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "coral",
+   "seg": 1.3,
+   "cartoes": [
+    "Você sabe",
+    "os seus?"
+   ]
+  },
+  {
+   "tipo": "item",
+   "fundo": "claro",
+   "seg": 1.7,
+   "numero": "1",
+   "texto": [
+    "Quanto rendeu",
+    "no ano?"
+   ]
+  },
+  {
+   "tipo": "item",
+   "fundo": "escuro",
+   "seg": 1.7,
+   "numero": "2",
+   "texto": [
+    "E o CDI, nas",
+    "mesmas datas?"
+   ]
+  },
+  {
+   "tipo": "item",
+   "fundo": "verde",
+   "seg": 1.9,
+   "numero": "3",
+   "texto": [
+    "Quanto sobrou após",
+    "IR e inflação?"
+   ]
+  },
+  {
+   "tipo": "item",
+   "fundo": "claro",
+   "seg": 1.7,
+   "numero": "4",
+   "texto": [
+    "Quanto a carteira",
+    "oscilou?"
+   ]
+  },
+  {
+   "tipo": "item",
+   "fundo": "escuro",
+   "seg": 1.7,
+   "numero": "5",
+   "texto": [
+    "Quanto pesa",
+    "o maior ativo?"
+   ]
+  },
+  {
+   "tipo": "tela",
+   "fundo": "escuro",
+   "seg": 2.8,
+   "titulo": [
+    "Confira a sua carteira"
+   ],
+   "legenda": "Salve e anote os cinco"
+  },
+  {
+   "tipo": "fim",
+   "fundo": "violeta",
+   "seg": 2,
+   "nota": "Conteúdo educativo. Não é recomendação de investimento."
+  }
+ ]
+}
