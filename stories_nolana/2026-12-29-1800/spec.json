@@ -1,0 +1,14 @@
+{
+ "tema": "família, sucessão e conversa sobre dinheiro: o que alguém de confiança deveria saber se você ficasse um mês sem poder resolver nada",
+ "formato": "carrossel",
+ "layout": "C (fundo verde-escuro com pergunta grande; respostas em telas creme; fechamento verde com a palavra NOLANA)",
+ "telas": 4,
+ "textos": [
+  {"tela": "1/4", "kicker": "Família e dinheiro", "pergunta": "Se você ficasse um mês sem poder resolver nada, alguém da família saberia onde está o seu dinheiro?", "apoio": "Uma internação, uma viagem longa, um imprevisto qualquer. Nessas horas, contas e aplicações continuam vencendo. Nas próximas telas: o que essa pessoa precisaria saber."},
+  {"tela": "2/4", "titulo": "O mínimo que alguém de confiança deveria saber", "itens": ["Onde você tem conta: bancos e corretoras, um por linha. Inclua a conta esquecida de anos atrás.", "O que vence e quando: aplicações com data de vencimento e o destino planejado para cada valor.", "O que paga a casa: de qual conta saem aluguel, escola, plano de saúde e outras despesas fixas.", "Com quem falar: contador, advogado, gerente ou consultor: nome e telefone."]},
+  {"tela": "3/4", "titulo": "Tudo cabe em uma folha", "apoio": "Uma família com 4 instituições e 9 aplicações. Três delas vencem em 2027.", "tabela": [["Banco A","Conta e reserva","sem prazo"],["Corretora B","5 aplicações","2 em 2027"],["Banco C","Previdência","sem prazo"],["Corretora D","2 aplicações","1 em 2027"]], "nota": "Nomes e números ilustrativos.", "destaque": "Senhas não entram na folha. Combine com a família onde elas ficam guardadas com segurança."},
+  {"tela": "4/4", "pergunta": "Quem, na sua família, saberia responder hoje?", "apoio": "Preencha a folha e mostre a essa pessoa. Uma conversa de meia hora já resolve a maior parte. Revise uma vez por ano, quando juntar os informes para a declaração do Imposto de Renda.", "marca": "NOLANA @nolana_wealth"}
+ ],
+ "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+ "contas": "1+5+1+2 = 9 aplicações; 2+1 = 3 vencem em 2027 (conferido em Python)"
+}
