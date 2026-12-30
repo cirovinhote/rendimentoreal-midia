@@ -1,0 +1,15 @@
+{
+ "tema": "conceito de investimento: IR regressivo na renda fixa tributada (CDB, Tesouro Direto); o prazo muda quanto do rendimento fica com você",
+ "formato": "video",
+ "layout": "D (comparação lado a lado: 22,5% x 15% e barras empilhadas 150 x 750 dias), fundo creme; gráfico de escada animado",
+ "duracao_s": 20,
+ "textos": [
+  "O mesmo rendimento, dois impostos diferentes. | Em CDB, Tesouro Direto e outros títulos de renda fixa tributados, o imposto de renda depende do prazo da aplicação. | Alíquota de IR sobre o rendimento: 22,5% até 180 dias; 15% acima de 720 dias",
+  "Quanto mais tempo, menor a alíquota. | até 180 dias 22,5%; 181 a 360 dias 20%; 361 a 720 dias 17,5%; acima de 720 dias 15%",
+  "Para cada R$ 1.000 de rendimento | Resgate aos 150 dias: imposto R$ 225, fica com você R$ 775 | Resgate aos 750 dias: imposto R$ 150, fica com você R$ 850 | R$ 75 de diferença no mesmo ganho.",
+  "Antes de aplicar, pergunte: em quantos dias você vai precisar deste dinheiro? [logo NOLANA]",
+  "Valores ilustrativos. O IR incide só sobre o rendimento. Antes de 30 dias, o resgate também paga IOF. Conteúdo educativo. Não é recomendação de investimento."
+ ],
+ "conta": "1000*0.225=225; 1000-225=775; 1000*0.15=150; 1000-150=850; 850-775=75",
+ "fonte_tabela_ir": "Tabela regressiva confirmada em 29/12/2026 (infinitepay.io/blog/tabela-ir-cdb, atualizado 12/11/2026; meelion.com, MP 1.303 caducou)"
+}

@@ -1,0 +1,53 @@
+<html><body style="margin:0;background:#F3ECDD"><canvas id=c width=1080 height=1920></canvas><img id=lg src="logo_transp.png" style="display:none"><script>
+const c=document.getElementById('c'),x=c.getContext('2d'),LG=document.getElementById('lg');
+const BG='#F3ECDD',V='#0F2A22',G='#C8952E',M='rgba(15,42,34,.68)',L='rgba(15,42,34,.25)';
+const cl=v=>Math.max(0,Math.min(1,v)),e=v=>{v=cl(v);return v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2},p=(t,a,b)=>e((t-a)/(b-a));
+const F=(s,w=500)=>x.font=`${w} ${s}px Montserrat`,S=(s,w=600)=>x.font=`${w} ${s}px "Crimson Text"`;
+function T(s,X,Y,a=1,col=V,al='left'){if(a<=0)return;x.globalAlpha=a;x.fillStyle=col;x.textAlign=al;x.fillText(s,X,Y);x.globalAlpha=1}
+const win=(t,a,b)=>Math.min(cl((t-a)/.4),cl((b-t)/.4));
+function head(o,lines,y0=370){S(88);lines.forEach((l,i)=>T(l[0],90,y0+i*96,o,l[1]||V))}
+// escada
+const X0=130,X1=990,YB=1300,DX=d=>X0+d/900*(X1-X0),RY=r=>YB-r/25*540;
+const ST=[[0,180,22.5,'até','180 dias'],[180,360,20,'181 a','360 dias'],[360,720,17.5,'361 a','720 dias'],[720,900,15,'acima de','720 dias']];
+function chart(t,o){if(o<=0)return;const prog=p(t,3.6,8.4)*900;x.globalAlpha=o;
+ x.strokeStyle=L;x.lineWidth=2;x.beginPath();x.moveTo(X0,YB);x.lineTo(X1,YB);x.stroke();
+ F(28,500);[0,180,360,720].forEach(d=>{T(String(d),DX(d),YB+44,o,M,'center')});T('dias de aplicação',X1,YB+92,o,M,'right');
+ // area e linha
+ x.beginPath();x.moveTo(X0,YB);ST.forEach(([a,b,r])=>{if(prog<=a)return;const bb=Math.min(b,prog);x.lineTo(DX(a),RY(r));x.lineTo(DX(bb),RY(r))});
+ let last=ST.filter(s=>prog>s[0]).pop();if(last){x.lineTo(DX(Math.min(last[1],prog)),YB);x.closePath();x.globalAlpha=o*.10;x.fillStyle=V;x.fill();}
+ x.globalAlpha=o;x.strokeStyle=V;x.lineWidth=6;x.lineJoin='round';x.beginPath();let first=true;
+ ST.forEach(([a,b,r])=>{if(prog<=a)return;const bb=Math.min(b,prog);if(first){x.moveTo(DX(a),RY(r));first=false}else x.lineTo(DX(a),RY(r));x.lineTo(DX(bb),RY(r))});x.stroke();
+ ST.forEach(([a,b,r,l1,l2],i)=>{const q=o*cl((prog-a)/90);if(q<=0)return;const cx=(DX(a)+DX(b))/2;
+  S(56);T(r.toLocaleString('pt-BR')+'%',cx,RY(r)-24,q,i==3?G:V,'center');
+  F(28,600);T(l1,cx,RY(r)+52,q,M,'center');T(l2,cx,RY(r)+88,q,M,'center')});
+ x.globalAlpha=1}
+// comparação lado a lado
+function col(t,o,cx,title,ir,net,t0){if(o<=0)return;S(58);T('Resgate aos',cx,660,o,V,'center');T(title,cx,720,o,V,'center');
+ const g=p(t,t0,t0+1.1),bx=cx-190,bw=170,bt=800,bh=540;
+ x.globalAlpha=o;x.strokeStyle=L;x.lineWidth=2;x.strokeRect(bx,bt,bw,bh);
+ const hi=bh*ir/1000*g,hn=bh*net/1000*g;x.fillStyle=V;x.fillRect(bx,bt+bh-hn,bw,hn);x.fillStyle=G;x.fillRect(bx,bt+bh-hn-hi,bw,hi);
+ const q=o*cl((g-.6)*3);F(28,500);T('Imposto',bx+bw+28,bt+bh-hn-hi/2-6,q,M);S(52);T('R$ '+ir,bx+bw+28,bt+bh-hn-hi/2+40,q,G);
+ F(28,500);T('Fica com você',bx+bw+28,bt+bh-hn/2-6,q,M);S(52);T('R$ '+net,bx+bw+28,bt+bh-hn/2+40,q,V);x.globalAlpha=1}
+function draw(t){x.fillStyle=BG;x.fillRect(0,0,1080,1920);
+ // 1 abertura
+ const o1=win(t,-1,3.3);head(o1,[['O mesmo rendimento,'],['dois impostos',G],['diferentes.',G]]);
+ F(32,500);['Em CDB, Tesouro Direto e outros títulos','de renda fixa tributados, o imposto de','renda depende do prazo da aplicação.'].forEach((s,i)=>T(s,90,690+i*48,o1*p(t,.6,1.2),V));
+ const o1b=o1*p(t,1.2,1.9);F(30,500);T('Alíquota de IR sobre o rendimento',540,960,o1b,M,'center');
+ x.globalAlpha=o1b;x.strokeStyle=L;x.lineWidth=2;x.beginPath();x.moveTo(540,1010);x.lineTo(540,1260);x.stroke();x.globalAlpha=1;
+ S(160);T('22,5%',300,1160,o1b,V,'center');T('15%',780,1160,o1b,G,'center');
+ F(30,600);T('até 180 dias',300,1230,o1b,M,'center');T('acima de 720 dias',780,1230,o1b,M,'center');
+ // 2 escada
+ const o2=win(t,3.3,10.6);head(o2,[['Quanto mais tempo,'],['menor a alíquota.',G]]);
+ F(30,500);T('Alíquota de IR sobre o rendimento',90,600,o2,M);chart(t,o2);
+ // 3 comparação
+ const o3=win(t,10.6,16.2);head(o3,[['Para cada R$ 1.000'],['de rendimento',G]]);
+ x.globalAlpha=o3;x.strokeStyle=L;x.lineWidth=2;x.beginPath();x.moveTo(540,630);x.lineTo(540,1340);x.stroke();x.globalAlpha=1;
+ col(t,o3,300,'150 dias',225,775,11.4);col(t,o3,780,'750 dias',150,850,12.3);
+ F(32,600);T('R$ 75 de diferença no mesmo ganho.',540,1420,o3*p(t,13.6,14.2),V,'center');
+ // 4 fechamento
+ const o4=cl((t-16.2)/.4);head(o4,[['Antes de aplicar,'],['pergunte:'],['em quantos dias',G],['você vai precisar',G],['deste dinheiro?',G]]);
+ const w=p(t,17.3,17.9);if(w>0&&LG.complete){x.globalAlpha=w;const lw=330,lh=lw*LG.naturalHeight/LG.naturalWidth;x.drawImage(LG,540-lw/2,1010,lw,lh);x.globalAlpha=1}
+ // aviso fixo
+ F(28,500);T('Valores ilustrativos. O IR incide só sobre o rendimento.',90,1490,1,M);T('Antes de 30 dias, o resgate também paga IOF.',90,1530,1,M);T('Conteúdo educativo. Não é recomendação de investimento.',90,1570,1,M);
+}
+</script></body></html>
