@@ -1,0 +1,42 @@
+{
+ "slides": [
+  {
+   "kicker": "Maior queda",
+   "title": "Caiu 30%. Quanto tempo leva para voltar?",
+   "body": "Depende de quanto a carteira rende depois da queda.\nNúmeros ilustrativos.",
+   "dark": true
+  },
+  {
+   "kicker": "Primeiro, a alta necessária",
+   "title": "R$ 100.000 caem 30% e viram R$ 70.000",
+   "big": "+42,9%",
+   "body": "Para voltar a R$ 100.000:\n30.000 ÷ 70.000 ≈ 42,9%",
+   "note": "Números ilustrativos."
+  },
+  {
+   "kicker": "Depois, o tempo",
+   "title": "Se render 10% ao ano depois da queda",
+   "big": "3,7 anos",
+   "body": "1,10 elevado a n = 1,429\nn = ln(1,429) ÷ ln(1,10) ≈ 3,7",
+   "note": "Juros compostos, taxa constante. Números ilustrativos."
+  },
+  {
+   "kicker": "Mesma queda, outro ritmo",
+   "title": "Anos para recuperar uma queda de 30%",
+   "body": "Rendendo 15% ao ano  →  2,6 anos\nRendendo 10% ao ano  →  3,7 anos\nRendendo 6% ao ano  →  6,1 anos",
+   "note": "Contados a partir do fundo da queda. Números ilustrativos."
+  },
+  {
+   "kicker": "A lição",
+   "title": "Queda maior, mais anos até voltar ao pico",
+   "body": "Por isso vale olhar o tamanho das quedas junto com a rentabilidade, e não só ela.",
+   "note": "Na vida real, o retorno varia ano a ano. Rentabilidade passada não garante resultado futuro."
+  },
+  {
+   "kicker": "Simulador grátis",
+   "title": "Veja o risco da sua carteira",
+   "body": "Volatilidade, rentabilidade e Sharpe, brutos e reais.\nLink na bio.",
+   "dark": true
+  }
+ ]
+}
