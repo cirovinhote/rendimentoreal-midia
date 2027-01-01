@@ -1,0 +1,14 @@
+{
+ "tema": "conceito de investimento: juros compostos; o rendimento reinvestido também rende (exemplo hipotético R$ 10.000 a 10% ao ano por 20 anos, rendimento sacado x reinvestido)",
+ "formato": "video",
+ "layout": "B (gráfico de área em tela cheia, pouco texto), fundo creme; área dourada entre as curvas = juros sobre juros",
+ "duracao_s": 20.5,
+ "textos": [
+  "R$ 10.000, 10% ao ano, 20 anos. | Investidor A: saca o rendimento todo ano. | Investidor B: deixa o rendimento aplicado. | Quanto cada um tem no fim?",
+  "O rendimento que fica também rende. | B: rendimento reinvestido R$ 67.275 | A: capital + rendimentos sacados R$ 30.000 | juros sobre juros",
+  "A diferença cresce com o tempo. | Depois de 5 anos: R$ 1.105 a mais para B | Depois de 10 anos: R$ 5.937 a mais para B | Depois de 20 anos: R$ 37.275 a mais para B",
+  "O rendimento das suas aplicações fica aplicado ou é gasto no caminho? [logo NOLANA]",
+  "Exemplo hipotético: 10% ao ano constantes, sem impostos, custos ou inflação. Conteúdo educativo. Não é recomendação de investimento."
+ ],
+ "conta": "composto 10000*1.1^n: n5=16105,10; n10=25937,42; n20=67275,00 | simples 10000*(1+0.1n): 15000; 20000; 30000 | diferenças 1105,10; 5937,42; 37275,00"
+}

@@ -1,0 +1,55 @@
+<html><body style="margin:0;background:#F3ECDD"><canvas id=c width=1080 height=1920></canvas><img id=lg src="logo_transp.png" style="display:none"><script>
+const c=document.getElementById('c'),x=c.getContext('2d'),LG=document.getElementById('lg');
+const BG='#F3ECDD',V='#0F2A22',G='#C8952E',M='rgba(15,42,34,.68)',L='rgba(15,42,34,.22)';
+const cl=v=>Math.max(0,Math.min(1,v)),e=v=>{v=cl(v);return v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2},p=(t,a,b)=>e((t-a)/(b-a));
+const F=(s,w=500)=>x.font=`${w} ${s}px Montserrat`,S=(s,w=600)=>x.font=`${w} ${s}px "Crimson Text"`;
+function T(s,X,Y,a=1,col=V,al='left'){if(a<=0)return;x.globalAlpha=a;x.fillStyle=col;x.textAlign=al;x.fillText(s,X,Y);x.globalAlpha=1}
+const win=(t,a,b)=>Math.min(cl((t-a)/.4),cl((b-t)/.4));
+function head(o,lines,y0=370){S(88);lines.forEach((l,i)=>T(l[0],90,y0+i*96,o,l[1]||V))}
+const br=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+// grafico de area: anos 0-20, valores 0-70 mil
+const X0=170,X1=960,YB=1330,YT=700,AX=n=>X0+n/20*(X1-X0),AY=v=>YB-v/70000*(YB-YT);
+const comp=n=>10000*Math.pow(1.1,n),simp=n=>10000*(1+.1*n);
+function chart(t,o){if(o<=0)return;const N=p(t,4.6,10.2)*20;x.globalAlpha=o;
+ x.strokeStyle=L;x.lineWidth=2;F(28,500);
+ [0,20000,40000,60000].forEach(v=>{x.globalAlpha=o;x.beginPath();x.moveTo(X0,AY(v));x.lineTo(X1,AY(v));x.stroke();T(v?(v/1000)+' mil':'0',X0-20,AY(v)+10,o,M,'right')});
+ [0,5,10,15,20].forEach(n=>T(String(n),AX(n),YB+44,o,M,'center'));T('anos',X1,YB+88,o,M,'right');
+ if(N>0){const st=Math.max(1,Math.ceil(N*8));
+  // area entre curvas (juros sobre juros)
+  x.beginPath();for(let i=0;i<=st;i++){const n=N*i/st;i?x.lineTo(AX(n),AY(comp(n))):x.moveTo(AX(n),AY(comp(n)))}
+  for(let i=st;i>=0;i--){const n=N*i/st;x.lineTo(AX(n),AY(simp(n)))}x.closePath();x.globalAlpha=o*.28;x.fillStyle=G;x.fill();
+  // area abaixo da simples
+  x.beginPath();x.moveTo(AX(0),YB);x.lineTo(AX(0),AY(simp(0)));x.lineTo(AX(N),AY(simp(N)));x.lineTo(AX(N),YB);x.closePath();x.globalAlpha=o*.10;x.fillStyle=V;x.fill();
+  x.globalAlpha=o;x.lineWidth=6;x.lineJoin='round';
+  x.strokeStyle=V;x.beginPath();x.moveTo(AX(0),AY(simp(0)));x.lineTo(AX(N),AY(simp(N)));x.stroke();
+  x.strokeStyle=G;x.beginPath();for(let i=0;i<=st;i++){const n=N*i/st;i?x.lineTo(AX(n),AY(comp(n))):x.moveTo(AX(n),AY(comp(n)))}x.stroke();
+  x.fillStyle=G;x.beginPath();x.arc(AX(N),AY(comp(N)),11,0,7);x.fill();x.fillStyle=V;x.beginPath();x.arc(AX(N),AY(simp(N)),11,0,7);x.fill();
+ }
+ const q=o*p(t,10.0,10.6);
+ S(50);T(br(comp(20)),AX(20)-26,AY(comp(20))-4,q,G,'right');T(br(simp(20)),AX(20)-26,AY(simp(20))-24,q,V,'right');
+ const q2=o*p(t,10.8,11.4);F(28,600);T('juros sobre juros',AX(13.6),AY(48500),q2,'#7a5716','right');if(q2>0){x.globalAlpha=q2;x.strokeStyle='#7a5716';x.lineWidth=2;x.beginPath();x.moveTo(AX(13.6)+10,AY(48500)-10);x.lineTo(AX(16.6),AY(38000));x.stroke();x.beginPath();x.arc(AX(16.6),AY(38000),6,0,7);x.fillStyle='#7a5716';x.fill()}
+ x.globalAlpha=1}
+function draw(t){x.fillStyle=BG;x.fillRect(0,0,1080,1920);
+ // 1 abertura
+ const o1=win(t,-1,3.9);head(o1,[['R$ 10.000,'],['10% ao ano,'],['20 anos.',G]]);
+ const a=o1*p(t,.7,1.3),b=o1*p(t,1.6,2.2);
+ F(34,600);T('Investidor A',90,780,a,V);F(34,500);T('saca o rendimento todo ano.',90,832,a,M);
+ F(34,600);T('Investidor B',90,960,b,G);F(34,500);T('deixa o rendimento aplicado.',90,1012,b,M);
+ S(64);T('Quanto cada um',90,1200,o1*p(t,2.5,3.1),V);T('tem no fim?',90,1270,o1*p(t,2.5,3.1),V);
+ // 2 grafico
+ const o2=win(t,3.9,13.4);head(o2,[['O rendimento que fica'],['também rende.',G]]);
+ x.globalAlpha=o2;F(28,600);x.fillStyle=G;x.fillRect(90,582,34,8);T('B: rendimento reinvestido',140,596,o2,V);
+ x.fillStyle=V;x.globalAlpha=o2;x.fillRect(90,632,34,8);T('A: capital + rendimentos sacados',140,646,o2,V);x.globalAlpha=1;
+ chart(t,o2);
+ // 3 diferenca
+ const o3=win(t,13.4,17.4);head(o3,[['A diferença cresce'],['com o tempo.',G]]);
+ [[5,1105,13.8],[10,5937,14.3],[20,37275,14.8]].forEach(([n,d,t0],i)=>{const q=o3*p(t,t0,t0+.5),y=730+i*190;
+  x.globalAlpha=q;x.fillStyle=G;x.beginPath();x.arc(110,y-18,12,0,7);x.fill();x.globalAlpha=1;
+  F(30,500);T('Depois de '+n+' anos',150,y-40,q,M);S(72);T(br(d)+' a mais para B',150,y+36,q,V)});
+ // 4 fechamento
+ const o4=cl((t-17.4)/.4);head(o4,[['O rendimento das'],['suas aplicações'],['fica aplicado ou é',G],['gasto no caminho?',G]]);
+ const w=p(t,18.3,18.9);if(w>0&&LG.complete){x.globalAlpha=w;const lw=330,lh=lw*LG.naturalHeight/LG.naturalWidth;x.drawImage(LG,540-lw/2,960,lw,lh);x.globalAlpha=1}
+ // aviso fixo
+ F(28,500);T('Exemplo hipotético: 10% ao ano constantes,',90,1490,1,M);T('sem impostos, custos ou inflação.',90,1530,1,M);T('Conteúdo educativo. Não é recomendação de investimento.',90,1570,1,M);
+}
+</script></body></html>
