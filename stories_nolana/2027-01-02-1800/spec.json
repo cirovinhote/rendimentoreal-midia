@@ -1,0 +1,52 @@
+{
+ "tema": "conceito de investimento: liquidez; em quantos dias o resgate vira dinheiro na conta (exemplo hipotético: resgate no mesmo dia x fundo com cotização em 30 dias e pagamento no dia útil seguinte)",
+ "formato": "carrossel",
+ "layout": "D (comparação lado a lado: dois calendários de 35 dias; reserva de emergência x objetivo em 5 anos), fundo verde-escuro; última tela com a palavra NOLANA",
+ "telas": 4,
+ "textos": [
+  {
+   "tela": "1/4",
+   "kicker": "Liquidez",
+   "titulo": "Se você pedir o resgate hoje, quando o dinheiro entra na sua conta?",
+   "apoio": [
+    "Duas aplicações podem ter rendimento parecido e prazos de resgate muito diferentes.",
+    "Esse prazo tem nome: liquidez. Ele aparece nos documentos da aplicação, mas costuma ser lido só depois que o dinheiro faz falta.",
+    "Nas próximas telas, dois exemplos hipotéticos lado a lado."
+   ]
+  },
+  {
+   "tela": "2/4",
+   "kicker": "Exemplo hipotético",
+   "titulo": "O mesmo pedido, no mesmo dia",
+   "A": "Resgate no mesmo dia: pediu no dia 0, o dinheiro está disponível no dia 0.",
+   "B": "Fundo: resgate em 30 dias. A cota é calculada no dia 30. O pagamento sai no dia útil seguinte.",
+   "nota": "Prazos ilustrativos, em dias corridos. Fim de semana e feriado podem atrasar o pagamento."
+  },
+  {
+   "tela": "3/4",
+   "kicker": "O que isso muda",
+   "titulo": "Cada parte do dinheiro tem um dia em que pode ser necessária",
+   "esquerda": "Reserva de emergência. Precisa estar à mão. Uma despesa médica ou um conserto urgente não esperam 31 dias. Aqui o prazo de resgate pesa mais do que alguns décimos a mais de rendimento.",
+   "direita": "Objetivo em 5 anos. Pode esperar. Se a data de uso está longe, um prazo de resgate maior pode ser aceitável, desde que você saiba qual é antes de aplicar.",
+   "apoio": "Em títulos com vencimento, vale outra pergunta: é possível sair antes? Alguns só pagam no vencimento. Outros podem ser vendidos antes, pelo preço do dia, que pode ser maior ou menor."
+  },
+  {
+   "tela": "4/4",
+   "kicker": "Dica prática",
+   "titulo": "Você sabe em quantos dias cada aplicação sua vira dinheiro na conta?",
+   "apoio": [
+    "Nos fundos, procure na lâmina os prazos de conversão das cotas e de pagamento do resgate.",
+    "Em CDBs e outros títulos, veja se há liquidez diária ou se o resgate é só no vencimento.",
+    "Anote o prazo ao lado de cada aplicação. Uma folha basta."
+   ],
+   "marca": "NOLANA"
+  }
+ ],
+ "aviso": "Conteúdo educativo. Não é recomendação de investimento.",
+ "horarios": [
+  "18:00",
+  "18:05",
+  "18:10",
+  "18:15"
+ ]
+}

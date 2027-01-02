@@ -1,0 +1,94 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Crimson;src:url(../../scripts/fonts/CrimsonText-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Crimson;src:url(../../scripts/fonts/CrimsonText-Regular.ttf);font-weight:400}
+@font-face{font-family:Mont;src:url(../../scripts/fonts/Montserrat.ttf);font-weight:100 900}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px}
+.s{width:1080px;height:1920px;position:relative;font-family:Mont;overflow:hidden;background:#0F2A22;color:#F3ECDD}
+.n{position:absolute;right:84px;top:262px;font:600 30px Mont;letter-spacing:2px;color:#C8952E}
+.k{position:absolute;left:84px;top:262px;font:600 28px Mont;letter-spacing:3px;text-transform:uppercase;color:#C8952E}
+.w{position:absolute;left:84px;right:84px;top:350px}
+h1{font:600 92px/1.02 Crimson;letter-spacing:-1px}
+h2{font:600 70px/1.05 Crimson;letter-spacing:-0.5px}
+.rule{width:120px;height:5px;background:#C8952E;margin:44px 0 40px}
+p{font:400 36px/1.45 Mont;color:#D9D2C2}
+p b{font-weight:600;color:#F3ECDD}
+.note{margin-top:26px;font:500 28px/1.4 Mont;color:#B9B2A3}
+.d{position:absolute;left:84px;right:40px;top:1556px;font:500 28px Mont;white-space:nowrap;color:#B9B2A3}
+.cols{display:flex;gap:40px;margin-top:40px}
+.col{flex:1;min-width:0}
+.card{background:#F3ECDD;color:#0F2A22;padding:30px 28px;height:100%}
+.card .h{min-height:116px}
+.card .t{font:600 30px Mont;letter-spacing:2px;text-transform:uppercase;color:#9A7020}
+.card .h{font:600 54px/1.05 Crimson;margin-top:12px}
+.card p{color:#23423A;font-size:30px;line-height:1.4;margin-top:16px}
+.card p b{color:#0F2A22}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:22px}
+.cal div{height:50px;display:flex;align-items:center;justify-content:center;font:600 24px Mont;color:#7d8f87;background:#E4DAC4}
+.cal .p{background:#0F2A22;color:#F3ECDD}
+.cal .e{background:#C9BEA6;color:#5d6e67}
+.cal .c{background:#2E5A4B;color:#F3ECDD}
+.cal .g{background:#C8952E;color:#0F2A22}
+.leg{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:34px;font:500 28px Mont;color:#D9D2C2}
+.leg span{display:flex;align-items:center;gap:12px}
+.leg i{display:inline-block;width:30px;height:30px}
+.vs{display:flex;gap:40px;margin-top:10px}
+.vs .col{border-top:5px solid #C8952E;padding-top:26px}
+.vs .lab{font:600 28px Mont;letter-spacing:2px;text-transform:uppercase;color:#C8952E}
+.vs .h{font:600 58px/1.05 Crimson;margin-top:14px}
+.vs p{font-size:31px;line-height:1.42;margin-top:20px}
+.word{position:absolute;left:84px;top:1430px;font:600 54px Crimson;letter-spacing:12px;color:#F3ECDD}
+</style></head><body>
+
+<div class="s" id="s1"><div class="k">Liquidez</div><div class="n">1/4</div><div class="w">
+<h1>Se você pedir o resgate hoje, quando o dinheiro entra na sua conta?</h1>
+<div class="rule"></div>
+<p>Duas aplicações podem ter rendimento parecido e prazos de resgate muito diferentes.</p>
+<p style="margin-top:28px">Esse prazo tem nome: <b>liquidez</b>. Ele aparece nos documentos da aplicação, mas costuma ser lido só depois que o dinheiro faz falta.</p>
+<p style="margin-top:28px">Nas próximas telas, dois exemplos hipotéticos lado a lado.</p>
+</div><div class="d">Conteúdo educativo. Não é recomendação de investimento.</div></div>
+
+<div class="s" id="s2"><div class="k">Exemplo hipotético</div><div class="n">2/4</div><div class="w">
+<h2>O mesmo pedido, no mesmo dia</h2>
+<div class="cols">
+<div class="col"><div class="card"><div class="t">Aplicação A</div><div class="h">Resgate no mesmo dia</div>
+<div class="cal" id="ca"></div>
+<p>Pediu no dia 0, o dinheiro está disponível no <b>dia 0</b>.</p></div></div>
+<div class="col"><div class="card"><div class="t">Aplicação B</div><div class="h">Fundo: resgate em 30&nbsp;dias</div>
+<div class="cal" id="cb"></div>
+<p>A cota é calculada no <b>dia 30</b>. O pagamento sai no dia útil seguinte.</p></div></div>
+</div>
+<div class="leg"><span><i style="background:#0F2A22;outline:3px solid #F3ECDD;outline-offset:-3px"></i>pedido</span><span><i style="background:#C9BEA6"></i>espera</span><span><i style="background:#2E5A4B"></i>cálculo da cota</span><span><i style="background:#C8952E"></i>dinheiro na conta</span></div>
+<div class="note">Prazos ilustrativos, em dias corridos. Fim de semana e feriado podem atrasar o pagamento.</div>
+</div><div class="d">Conteúdo educativo. Não é recomendação de investimento.</div></div>
+
+<div class="s" id="s3"><div class="k">O que isso muda</div><div class="n">3/4</div><div class="w">
+<h2>Cada parte do dinheiro tem um dia em que pode ser necessária</h2>
+<div class="rule"></div>
+<div class="vs">
+<div class="col"><div class="lab">Reserva de emergência</div><div class="h">Precisa estar à&nbsp;mão</div>
+<p>Uma despesa médica ou um conserto urgente não esperam 31 dias. Aqui o prazo de resgate pesa mais do que alguns décimos a mais de rendimento.</p></div>
+<div class="col"><div class="lab">Objetivo em 5 anos</div><div class="h">Pode esperar</div>
+<p>Se a data de uso está longe, um prazo de resgate maior pode ser aceitável, desde que você saiba qual é antes de aplicar.</p></div>
+</div>
+<p style="margin-top:48px">Em títulos com vencimento, vale outra pergunta: é possível sair antes? Alguns só pagam no vencimento. Outros podem ser vendidos antes, pelo preço do dia, que pode ser maior ou menor.</p>
+</div><div class="d">Conteúdo educativo. Não é recomendação de investimento.</div></div>
+
+<div class="s" id="s4"><div class="k">Dica prática</div><div class="n">4/4</div><div class="w">
+<h1 style="font-size:84px">Você sabe em quantos dias cada aplicação sua vira dinheiro na conta?</h1>
+<div class="rule"></div>
+<p>Nos fundos, procure na lâmina os prazos de <b>conversão das cotas</b> e de <b>pagamento do resgate</b>.</p>
+<p style="margin-top:26px">Em CDBs e outros títulos, veja se há liquidez diária ou se o resgate é só no vencimento.</p>
+<p style="margin-top:26px">Anote o prazo ao lado de cada aplicação. Uma folha basta.</p>
+</div>
+<div class="word">NOLANA</div>
+<div class="d">Conteúdo educativo. Não é recomendação de investimento.</div></div>
+
+<script>
+function cal(id,mode){const el=document.getElementById(id);for(let i=0;i<35;i++){const c=document.createElement('div');c.textContent=i;
+if(mode=='a'){if(i==0){c.className='g';c.style.outline='4px solid #0F2A22';c.style.outlineOffset='-4px'}}
+else{if(i==0)c.className='p';else if(i<30)c.className='e';else if(i==30)c.className='c';else if(i==31)c.className='g';}
+el.appendChild(c)}}
+cal('ca','a');cal('cb','b');
+</script>
+</body></html>
